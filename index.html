@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jay Kishan Panjiyar | Product Management, AI Transformation &amp; Analytics</title>
-  <meta name="description" content="Jay Kishan Panjiyar: product management, AI transformation, and analytics. Engineer and Babson STEM MBA working across fintech, payments, and financial data. Product Lead at SRAN. Professional Scrum Product Owner I (PSPO I) certified." />
+  <meta name="description" content="Jay Kishan Panjiyar: product management, AI transformation, and analytics. Engineer and Babson STEM MBA working across fintech, payments, and financial data. Product Lead at Clinwis and SRAN. Professional Scrum Product Owner I (PSPO I) certified." />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -107,7 +107,7 @@
     .story-photo img { width: 100%; height: 100%; object-fit: cover; }
 
     /* Work */
-    .showcase-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 20px; }
+    .showcase-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     .showcase-card { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; transition: box-shadow 0.25s, transform 0.25s; }
     .showcase-card:hover { box-shadow: 0 24px 48px -24px rgba(21,20,15,0.25); transform: translateY(-3px); }
     .showcase-card[data-image] { cursor: zoom-in; }
@@ -116,7 +116,7 @@
     .showcase-content h3 { font-family: var(--serif); font-weight: 600;  font-size: 28px; letter-spacing: -0.015em; line-height: 1.08; margin: 12px 0 10px; }
     .showcase-content p { color: var(--mute); font-size: 15.5px; }
     .card-link { display: inline-flex; margin-top: 22px; color: var(--accent); font-weight: 600; font-size: 15px; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
-    .text-card { grid-row: span 2; background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .text-card { background: var(--ink); color: var(--bg); border-color: var(--ink); }
     .text-card .showcase-content { padding: 40px 40px 0; }
     .text-card .pill { color: #9DB0FF; }
     .text-card .showcase-content h3 { font-size: 50px; line-height: 1; }
@@ -226,6 +226,32 @@
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
     .reveal.in { opacity: 1; transform: none; }
 
+
+    /* Story */
+    .story { display: grid; grid-template-columns: 1fr 0.42fr; gap: 64px; align-items: start; }
+    .chapter { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 28px 0; border-top: 1px solid var(--line); }
+    .chapter:first-child { border-top: 0; padding-top: 0; }
+    .chapter .when { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; line-height: 1.3; }
+    .chapter .when small { display: block; font-weight: 500; font-size: 13px; color: var(--dim); margin-top: 6px; letter-spacing: 0; }
+    .chapter p { color: var(--mute); font-size: 17.5px; line-height: 1.7; }
+    .chapter p strong { color: var(--ink); font-weight: 600; }
+    .story-aside { position: sticky; top: 96px; }
+    .story-caption { margin-top: 12px; color: var(--dim); font-size: 13.5px; }
+    .live-links { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 22px; }
+    .live-links .card-link { margin-top: 0; }
+    .experience-desc { margin-top: 14px; color: var(--ink); font-size: 15.5px; }
+    .experience-org a { color: var(--accent); border-bottom: 1px solid currentColor; }
+    .li-title { display: block; color: var(--ink); font-weight: 600; margin-bottom: 2px; }
+    .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .quote { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .quote blockquote { font-size: 19px; line-height: 1.45; font-weight: 500; letter-spacing: -0.01em; }
+    .quote blockquote::before { content: "\201C"; display: block; font-size: 48px; line-height: 0.6; color: var(--accent); margin-bottom: 14px; font-weight: 700; }
+    .quote figcaption { font-size: 13.5px; color: var(--dim); }
+    .quote figcaption strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: 2px; }
+    .achievement-panel { min-height: 0; display: flex; flex-direction: column; align-self: start; }
+    .achievement-panel img { position: static; aspect-ratio: 1 / 1; height: auto; }
+    .achievement-panel::after { display: none; }
+    .achievement-panel .overlay { position: static; }
     @media (max-width: 1080px) {
       .nav { display: none; }
       h1 { font-size: 62px; }
@@ -237,6 +263,8 @@
       .story-grid, .showcase-grid, .experience-layout, .achievement-wrap, .contact-wrap { grid-template-columns: 1fr; gap: 32px; }
       .story-photo { max-width: 420px; }
       .text-card { grid-row: auto; }
+      .story, .quotes { grid-template-columns: 1fr; gap: 28px; }
+      .story-aside { position: static; max-width: 420px; }
       .experience-side { position: static; }
       .section-top { grid-template-columns: 1fr; gap: 14px; }
       .section-title { font-size: 40px; }
@@ -262,6 +290,8 @@
       .sran-stats { padding: 24px 24px 0; }
       .pipe { padding: 20px 24px 30px; }
       .experience-entry { grid-template-columns: 1fr; gap: 8px; }
+      .chapter { grid-template-columns: 1fr; gap: 8px; }
+      .chapter p { font-size: 16px; }
       .experience-head h3 { font-size: 23px; }
       .achievement-cards { grid-template-columns: 1fr; }
       .achievement-panel { min-height: 460px; }
@@ -290,11 +320,11 @@
         </div>
         <div class="brand-text">
           <strong>Jay Kishan Panjiyar</strong>
-          <span>Product Lead, SRAN · Boston</span>
+          <span>Product Lead</span>
         </div>
       </a>
       <nav class="nav">
-        <a href="#about">About</a>
+        <a href="#about">Story</a>
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#achievements">Achievements</a>
@@ -310,7 +340,7 @@
       <div class="hero-copy">
         <div class="mono eyebrow">Product Management · AI Transformation · Analytics</div>
         <h1>Turning AI into products teams trust.</h1>
-        <p class="lead">I lead product at SRAN, where AI turns unstructured company filings into validated financial data. I connect customer needs, product strategy, and hands on AI implementation so AI moves from pilot to something teams rely on every day.</p>
+        <p class="lead">Most products don't fail because the technology is hard. They fail in the gap between what engineers can build and what customers will actually use. I have worked on both sides of that gap, and now I work in the middle of it.</p>
         <a class="credential" href="https://www.credly.com/badges/c4fe2ae5-cb8d-4af0-a831-c1920c166896/" target="_blank" rel="noopener noreferrer" aria-label="Verify Professional Scrum Product Owner I badge on Credly">
           <span class="credential-mark">PSPO I</span>
           <span>Professional Scrum Product Owner I, Scrum.org</span>
@@ -327,7 +357,7 @@
           </div>
           <div class="mini-card">
             <small class="mono">Edge</small>
-            <strong>Engineer turned MBA, with hands on work in fintech, payments, and financial data.</strong>
+            <strong>Engineer by training, operator by experience, product manager by choice.</strong>
           </div>
         </div>
       </div>
@@ -345,38 +375,62 @@
 
     <section class="metrics reveal">
       <div class="metric">
-        <strong>1,500+</strong>
-        <span>business partnerships closed by my team at IME Khalti, including 150+ Tier 1</span>
+        <strong>2</strong>
+        <span>live AI products I lead: Clinwis and SRAN</span>
+      </div>
+      <div class="metric">
+        <strong>3</strong>
+        <span>clinics live on the Clinwis free pilot, after 20+ owner and dentist interviews</span>
       </div>
       <div class="metric">
         <strong>280</strong>
-        <span>companies across 12 sectors in SRAN's public Financials directory</span>
+        <span>NEPSE listed companies across 12 sectors on SRAN</span>
       </div>
       <div class="metric">
-        <strong>10+</strong>
-        <span>new services, partnerships, and business initiatives at IME Khalti, including Khalti Places</span>
-      </div>
-      <div class="metric">
-        <strong>Top 20</strong>
-        <span>global Hult Prize Campus Director recognition, Class of 2021</span>
+        <strong>100%</strong>
+        <span>data integrity validated on 9 major commercial banks before shipping</span>
       </div>
     </section>
 
     <section id="about" class="block reveal">
       <div class="section-top">
         <div>
-          <span class="mono section-kicker">About</span>
-          <h2 class="section-title">Built across fintech, clean energy, and financial data.</h2>
+          <span class="mono section-kicker">My Story</span>
+          <h2 class="section-title">Engineer by training, operator by experience, product manager by choice.</h2>
         </div>
       </div>
-      <div class="story-grid">
-        <div class="story-card">
-          <p>I am a product professional focused on AI transformation, with an engineering degree and a STEM designated MBA from Babson College, where I concentrated in Business Analytics, Machine Learning, and Entrepreneurship. I have worked across Nepal, South Asia, and the United States.</p>
-          <p>At SRAN, I lead product and build the AI pipelines behind a financial research platform for Nepal's equity market. At IME Khalti, I helped launch Khalti Places and led payment integrations for merchants. In Boston, I built a Python prospecting tool at FireFlower and Excel reporting models at Babson.</p>
-          <p>I am most useful where AI meets real customer problems: defining the requirements, validating the output, and getting teams to adopt it.</p>
+      <div class="story">
+        <div class="chapters">
+          <div class="chapter">
+            <div class="when">The building side<small>IOE Pulchowk · 2016 to 2021</small></div>
+            <p>I started on the building side. I trained as an <strong>electronics and communication engineer</strong> with a focus on data science and AI, and I still write code.</p>
+          </div>
+          <div class="chapter">
+            <div class="when">What code can't do<small>Hult Prize · 2021 to 2022</small></div>
+            <p>Hult Prize showed me what code alone can't do. As Regional Associate for Central and South Asia, I mentored <strong>more than 100 Campus Directors</strong> and ran operations for <strong>four Regional Impact Summits</strong> in Mumbai, Dhaka, Islamabad and Kathmandu. I watched student teams across the region try to turn ideas into ventures. The ones that survived kept talking to the people they were building for.</p>
+          </div>
+          <div class="chapter">
+            <div class="when">The commercial side<small>IME Khalti · 2023 to 2024</small></div>
+            <p>So I crossed to the commercial side. At IME Khalti, Nepal's leading digital wallet, I helped launch <strong>Khalti Places</strong> as part of more than 10 new services and partnerships. I also managed 16 business development officers on a team that closed <strong>more than 1,500 partnerships</strong>, including 150+ Tier 1 businesses. Merchants don't care how elegant your technology is. They care whether it brings in customers.</p>
+          </div>
+          <div class="chapter">
+            <div class="when">Connecting the two<small>Babson and FireFlower · 2024 to 2026</small></div>
+            <p>Babson is where I connected the two, through a <strong>STEM MBA</strong> with two concentrations: Business Analytics &amp; Machine Learning, and Entrepreneurship. At FireFlower Alternative Energy, I tested that as a product and technology consultant. I built internal tools and prototypes, put them in front of leadership, and let their reactions shape the next version.</p>
+          </div>
+          <div class="chapter">
+            <div class="when">Answers investors can trust<small>SRAN · 2025 to now</small></div>
+            <p>At SRAN, I lead data and AI for a research platform covering <strong>280 listed companies</strong> in Nepal's capital markets. The hard problem there isn't getting AI to answer. It's getting an answer an investor can trust, which is why we validated bank data to <strong>100% integrity</strong> before shipping it.</p>
+          </div>
+          <div class="chapter">
+            <div class="when">Zero to one<small>Clinwis · 2026 to now</small></div>
+            <p>Today I am building Clinwis from zero to one. It is a live <strong>AI CFO for dental and specialty clinic owners</strong>, with <strong>3 clinics</strong> using it in a free pilot. It is everything I have learned in one product: engineering discipline, real users, and numbers that trace back to their source.</p>
+          </div>
         </div>
-        <div class="story-photo">
-          <img src="images/Case3.jpeg" alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" loading="lazy" />
+        <div class="story-aside">
+          <div class="story-photo">
+            <img src="images/Case3.jpeg" alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" loading="lazy" />
+          </div>
+          <p class="story-caption">Presenting a healthcare budget strategy to Vertex Pharmaceuticals leadership.</p>
         </div>
       </div>
     </section>
@@ -387,29 +441,53 @@
           <span class="mono section-kicker">Selected Work</span>
           <h2 class="section-title">Selected work: product, data, and strategy.</h2>
         </div>
+        <p class="section-desc">Two live products I lead, plus consulting work in clean energy and healthcare. Every link opens the real thing.</p>
       </div>
       <div class="showcase-grid">
         <article class="showcase-card text-card">
           <div class="showcase-content">
-            <div class="pill">Product</div>
-            <h3>SRAN, a financial research platform for Nepal</h3>
-            <p>Lead product and built the AI pipelines that turn unstructured company filings into structured, standardized financial data.</p>
-            <a class="card-link" href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">Visit sran.com.np ↗</a>
+            <div class="pill">Live pilot · AI product</div>
+            <h3>Clinwis, an AI CFO for dental and specialty clinic owners</h3>
+            <p>Connects accounting, bank and practice data, explains why profit and cash differ, and tests hiring, equipment and expansion decisions before the owner commits.</p>
+            <div class="live-links">
+              <a class="card-link" href="https://clinverahealth.com/" target="_blank" rel="noopener noreferrer">Visit clinverahealth.com ↗</a>
+              <a class="card-link" href="https://clinwis-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Try the demo ↗</a>
+            </div>
           </div>
           <div class="sran-stats">
-            <div><strong>17</strong><span>NEPSE indices and subindices tracked</span></div>
-            <div><strong>280</strong><span>companies across 12 sectors in Financials</span></div>
+            <div><strong>3</strong><span>clinics live on a free pilot</span></div>
+            <div><strong>20+</strong><span>interviews with clinic owners and dentists</span></div>
           </div>
           <div class="pipe">
-            <span class="mono">Pipeline</span>
-            <div class="node"><span class="ic">IN</span>Unstructured company filings</div>
-            <div class="arrow"></div>
-            <div class="node"><span class="ic">AI</span>AI extraction pipelines</div>
-            <div class="arrow"></div>
-            <div class="node"><span class="ic">STD</span>Standardization for inconsistently named financial fields</div>
-            <div class="arrow"></div>
-            <div class="node"><span class="ic">OUT</span>Structured financial datasets</div>
-            <div class="stack"><span class="tag">Gemini</span><span class="tag">Python</span><span class="tag">Google Cloud</span><span class="tag">Supabase</span></div>
+            <span class="mono">How it earns trust</span>
+            <div class="node"><span class="ic">01</span>Python computes every number</div>
+            <div class="node"><span class="ic">02</span>Gemini only explains</div>
+            <div class="node"><span class="ic">03</span>A validator rejects any AI answer that doesn't match</div>
+            <div class="node"><span class="ic">04</span>Evidence grade, source and timestamp on every number</div>
+            <div class="stack"><span class="tag">MVP with 5 core capabilities</span><span class="tag">$0.26 to $0.39 AI cost per clinic per month</span></div>
+          </div>
+        </article>
+
+        <article class="showcase-card text-card">
+          <div class="showcase-content">
+            <div class="pill">Live product · Fintech</div>
+            <h3>SRAN, a financial research platform for Nepal</h3>
+            <p>Free market data, charting, an AI session summary, and as filed financial statements for 280 NEPSE listed companies across 12 sectors. Freemium, with 4 paid products planned.</p>
+            <div class="live-links">
+              <a class="card-link" href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">Visit sran.com.np ↗</a>
+            </div>
+          </div>
+          <div class="sran-stats">
+            <div><strong>280</strong><span>companies across 12 sectors</span></div>
+            <div><strong>100%</strong><span>data integrity on 9 major commercial banks</span></div>
+          </div>
+          <div class="pipe">
+            <span class="mono">What I led</span>
+            <div class="node"><span class="ic">01</span>A team of 5, from a RAG prototype to a live market terminal</div>
+            <div class="node"><span class="ic">02</span>2,332 scraped PDF links narrowed to 640 relevant filings</div>
+            <div class="node"><span class="ic">03</span>Extraction expanded from 1 to 7 sectors</div>
+            <div class="node"><span class="ic">04</span>Tiered extraction chosen after evaluating 10+ PDF and AI tools</div>
+            <div class="stack"><span class="tag">Gemini 2.5 Flash</span><span class="tag">Python</span><span class="tag">Google Cloud</span><span class="tag">Supabase</span></div>
           </div>
         </article>
 
@@ -422,8 +500,8 @@
           </div>
         </article>
 
-        <article class="showcase-card" data-title="Presenting strategy at Vertex Pharmaceuticals" data-caption="Presenting a healthcare budget strategy to Vertex Pharmaceuticals executives" data-alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" data-image="images/Case3.jpeg" data-category="work">
-          <img src="images/Case3.jpeg" alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" loading="lazy" style="object-position: 50% 30%;" />
+        <article class="showcase-card" data-title="Presenting strategy at Vertex Pharmaceuticals" data-caption="Presenting a healthcare budget strategy to Vertex Pharmaceuticals executives" data-alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" data-image="images/Case4.jpeg" data-category="work">
+          <img src="images/Case4.jpeg" alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" loading="lazy" style="object-position: 50% 35%;" />
           <div class="showcase-content">
             <div class="pill blue">Strategy</div>
             <h3>Presented strategy to Vertex Pharmaceuticals</h3>
@@ -444,91 +522,132 @@
       <div class="experience-layout">
         <div class="experience-list">
           <article class="experience-entry">
-            <div class="experience-meta">March 2025 to Present · Part time<br />Remote<br /><span class="pill now">Current</span></div>
+            <div class="experience-meta">October 2026 to Present<br />Full time<br />Boston, MA, USA<br /><span class="pill now">Current</span></div>
             <div>
               <div class="experience-head">
                 <h3>Product Lead</h3>
-                <div class="experience-org">SRAN</div>
+                <div class="experience-org">Clinwis · <a href="https://clinverahealth.com/" target="_blank" rel="noopener noreferrer">clinverahealth.com ↗</a></div>
               </div>
+              <p class="experience-desc">AI CFO for dental and specialty clinic owners, live with 3 pilot clinics. Connects accounting, bank and practice data, explains why profit and cash differ, and tests hiring, equipment and expansion decisions before the owner commits.</p>
               <ul>
-                <li>Own product strategy and the roadmap, using client research to define requirements and prioritize features with a distributed team.</li>
-                <li>Built AI extraction pipelines with Gemini, Python, Google Cloud, and Supabase that convert unstructured company filings into structured financial datasets, plus a standardization approach for inconsistently named financial fields.</li>
-                <li>The platform tracks 17 NEPSE indices and subindices, and its public Financials directory lists 280 companies across 12 sectors. <a href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">sran.com.np</a></li>
+                <li>Ran 20+ interviews with clinic owners and dentists to decide what to build first.</li>
+                <li>Onboarded 3 clinics as active users on a free pilot.</li>
+                <li>Shipped the MVP: AI CFO as the P0 recurring core, expansion tools as P1 and P2 add ons, with 5 core capabilities at launch.</li>
+                <li>Wrote the feature brief, prioritized backlog and UI screen map, working cross functionally with a dentist cofounder and engineering.</li>
+                <li>Built a 19 endpoint API and 5 schema database.</li>
+                <li>Set the core AI rule: Python computes every number, Gemini only explains, and a validator rejects any AI answer that doesn't match.</li>
+                <li>Required an evidence grade, source and timestamp on every number so owners can trace any figure to its record.</li>
+                <li>Modeled unit economics: $0.26 to $0.39 AI cost per clinic per month; platform cost falls from $4.89 to $1.04 per clinic from 10 to 500 clinics.</li>
               </ul>
             </div>
           </article>
 
           <article class="experience-entry">
-            <div class="experience-meta">September 2025 to May 2026<br />Boston, MA, USA</div>
+            <div class="experience-meta">March 2025 to Present<br />Part time<br />Remote<br /><span class="pill now">Current</span></div>
+            <div>
+              <div class="experience-head">
+                <h3>Product Lead | AI &amp; Data Products</h3>
+                <div class="experience-org">SRAN · <a href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">sran.com.np ↗</a></div>
+              </div>
+              <p class="experience-desc">Financial research platform for Nepal capital markets, live at sran.com.np. Free market data, charting, an AI session summary, and as filed financial statements for 280 NEPSE listed companies across 12 sectors. Freemium, with 4 paid products planned.</p>
+              <ul>
+                <li>Built the product and led a team of 5 from a RAG prototype to a live market terminal.</li>
+                <li>Interviewed 5+ brokers and institutions to decide what to build first.</li>
+                <li>Own product strategy and the roadmap, translating feedback from pilot clients and internal users into requirements and priorities.</li>
+                <li>Led the 0 to 1 launch of the financial documents API (v1.0, Nov 2025) and expanded extraction from 1 to 7 sectors.</li>
+                <li>Led an AI extraction pipeline (Gemini 2.5 Flash, Python, Google Cloud, Supabase) that narrowed 2,332 scraped PDF links to 640 relevant filings.</li>
+                <li>Drove validation with the data team to reach 100% data integrity on 9 major commercial banks.</li>
+                <li>Chose a tiered extraction strategy after evaluating 10+ PDF and AI tools: cheap parsing for simple files, Gemini for complex and scanned ones.</li>
+                <li>Define go to market plans and adoption metrics, including wallet payments and no auto renew plans.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-entry">
+            <div class="experience-meta">September 2025 to May 2026<br />Part time<br />Greater Boston</div>
             <div>
               <div class="experience-head">
                 <h3>Business &amp; Data Analyst</h3>
                 <div class="experience-org">Babson College</div>
               </div>
+              <p class="experience-desc">Operational reporting, data quality, requirements gathering, and technology coordination for Accessibility Services.</p>
               <ul>
-                <li>Extracted, cleaned, and modeled accommodation and examination data from AIM in Excel, producing reports on service demand and operational capacity for the Director.</li>
-                <li>Gathered reporting requirements and coordinated with IT teams on AIM integration options and Power BI dashboard development.</li>
+                <li>Extracted, cleaned, reconciled, and modeled AIM accommodation and examination data in Excel, producing service demand and capacity reports for the Director.</li>
+                <li>Gathered reporting requirements and coordinated with IT and institutional data teams on AIM integration options and Power BI reporting development.</li>
+                <li>Created proctor training materials, verified Canvas examination settings, and resolved scheduling and technology access issues.</li>
+                <li>Helped reorganize approximately 350 examinations affected by a March snowstorm, coordinating schedule changes and operational adjustments.</li>
               </ul>
             </div>
           </article>
 
           <article class="experience-entry">
-            <div class="experience-meta">September 2025 to May 2026<br />Boston, MA, USA</div>
-            <div>
-              <div class="experience-head">
-                <h3>Board Fellow</h3>
-                <div class="experience-org">Justice 4 Housing</div>
-              </div>
-              <p class="experience-note">Contributed to board discussions on governance, resource allocation, and program effectiveness through Babson Board Fellows.</p>
-            </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">May 2025 to August 2025<br />Boston, MA, USA</div>
+            <div class="experience-meta">May 2025 to August 2025<br />Internship<br />Boston, MA, USA</div>
             <div>
               <div class="experience-head">
                 <h3>Product &amp; Technology Consultant</h3>
                 <div class="experience-org">FireFlower Alternative Energy</div>
               </div>
+              <p class="experience-desc">Clean energy advisory work combining AI and technology adoption, property data, and project economics.</p>
               <ul>
-                <li>Built an internal tool using Python, Google Colab, and OpenStreetMap to locate commercial properties, estimate rooftop area, and generate prospect lists for solar outreach.</li>
-                <li>Developed financial models to assess project costs, returns, and the viability of renewable energy opportunities.</li>
-                <li>Automated Salesforce activities and connected workflows, cutting related operational costs an estimated 20%.</li>
+                <li>Supported AI and technology adoption through rapid prototypes, leadership demonstrations, and iterative feedback.</li>
+                <li>Built an internal property identification prototype using Python, Google Colab, and OpenStreetMap to locate commercial properties, estimate rooftop area, and generate solar prospect lists.</li>
+                <li>Automated Salesforce activities and connected business systems, reducing manual administration by 20% and improving the organization of customer information and follow ups.</li>
+                <li>Developed financial models and contributed research to evaluate clean energy project costs, returns, and viability.</li>
               </ul>
             </div>
           </article>
 
           <article class="experience-entry">
-            <div class="experience-meta">January 2025 to May 2025<br />Boston, MA, USA</div>
+            <div class="experience-meta">June 2025 to July 2025<br />Part time<br />Remote</div>
+            <div>
+              <div class="experience-head">
+                <h3>Academic Mentor, Summer Study Program</h3>
+                <div class="experience-org">Babson F.W. Olin Graduate School of Business</div>
+              </div>
+              <ul>
+                <li>Mentored 40+ students from 30+ countries through customer discovery, prototyping, and social impact business development.</li>
+                <li>Delivered 100+ hours of instruction and coaching across 14 modules, guiding teams toward 10 Social Impact Project pitches.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-entry">
+            <div class="experience-meta">January 2025 to May 2025<br />Internship<br />Boston, MA, USA</div>
             <div>
               <div class="experience-head">
                 <h3>Strategy Consultant</h3>
                 <div class="experience-org">Central One Federal Credit Union · Babson Consulting Experience</div>
               </div>
+              <p class="experience-desc">MBA consulting project completed through Babson Consulting Experience as part of a five person team.</p>
               <ul>
                 <li>Led the strategy and analytics workstream evaluating more than $500K in philanthropic programs.</li>
-                <li>Designed an Impact Score Model and identified a potential 25% cost reduction within selected lower performing initiatives.</li>
+                <li>Designed an Impact Score Model combining cost efficiency, beneficiary reach, community impact, and satisfaction to compare programs.</li>
+                <li>Conducted and supported 10+ stakeholder interviews, combining qualitative findings with program data to inform funding priorities.</li>
+                <li>Identified a potential 25% cost reduction opportunity within selected lower performing initiatives and recommended resource reallocation.</li>
               </ul>
             </div>
           </article>
 
           <article class="experience-entry">
-            <div class="experience-meta">April 2023 to August 2024<br />Lalitpur, Nepal</div>
+            <div class="experience-meta">April 2023 to August 2024<br />Full time<br />Kathmandu, Nepal</div>
             <div>
               <div class="experience-head">
                 <h3>Product, Partnerships &amp; Innovation Manager</h3>
                 <div class="experience-org">IME Khalti Ltd.</div>
               </div>
+              <p class="experience-desc">Fintech company providing digital wallets, payment gateways, QR, POS, and enterprise payment solutions in Nepal.</p>
               <ul>
-                <li>Helped launch Khalti Places, a deals and offers platform for wallet users, as part of 10+ new services, partnerships, and business initiatives.</li>
-                <li>Translated merchant and institutional client needs into integration requirements across wallets, payment gateways, QR, and POS solutions.</li>
+                <li>Helped launch Khalti Places, a platform for merchant deals and offers and still an active IME Khalti product, as part of 10+ new services, partnerships, and business initiatives.</li>
+                <li>Translated merchant and institutional client needs into integration requirements, coordinating onboarding and launch activities across product, technology, operations, and finance.</li>
                 <li>Managed 16 business development officers on a team that closed 1,500+ business partnerships, including 150+ Tier 1 businesses.</li>
+                <li>Conducted market and competitor research and supported partnership discussions with Simpaisa and Yango, assessing commercial, technical, operational, and regulatory considerations.</li>
+                <li>Coordinated digital finance and financial inclusion initiatives with organizations including UNDP, UNICEF, RERL, and the Red Cross.</li>
               </ul>
             </div>
           </article>
 
           <article class="experience-entry">
-            <div class="experience-meta">September 2022 to April 2023<br />Kathmandu, Nepal</div>
+            <div class="experience-meta">September 2022 to April 2023<br />Hybrid<br />Nepal</div>
             <div>
               <div class="experience-head">
                 <h3>Community Manager</h3>
@@ -536,21 +655,21 @@
               </div>
               <ul>
                 <li>Built and managed a community of 1,000+ students participating in coding, robotics, and STEM programs.</li>
-                <li>Expanded outreach across 10+ cities in Nepal through school partnerships, workshops, and educational events.</li>
+                <li>Expanded outreach across 10+ cities in Nepal through school partnerships, workshops, educational events, and community engagement.</li>
               </ul>
             </div>
           </article>
 
           <article class="experience-entry">
-            <div class="experience-meta">June 2021 to August 2022<br />Kathmandu, Nepal</div>
+            <div class="experience-meta">June 2021 to August 2022<br />Full time<br />Kathmandu, Nepal</div>
             <div>
               <div class="experience-head">
                 <h3>Regional Associate for Central and South Asia</h3>
                 <div class="experience-org">Hult Prize Foundation</div>
               </div>
               <ul>
-                <li>Part of a regional team that recruited and onboarded 500+ Campus Directors across Asia; personally mentored and supervised 100+ across Central and South Asia.</li>
-                <li>Directed operational planning for four Regional Impact Summits in Mumbai, Dhaka, Islamabad, and Kathmandu.</li>
+                <li>Part of a regional team that recruited and onboarded 500+ Campus Directors across Asia; personally mentored and supervised 100+ Campus Directors across Central and South Asia.</li>
+                <li>Directed operational planning for four Regional Impact Summits in Mumbai, Dhaka, Islamabad, and Kathmandu, coordinating teams, schedules, judges, and startup participants.</li>
               </ul>
             </div>
           </article>
@@ -558,29 +677,38 @@
 
         <aside class="experience-side">
           <div class="side-block">
+            <h3>Education</h3>
+            <ul class="compact-list">
+              <li><strong class="li-title">MBA, Babson F.W. Olin Graduate School of Business</strong>August 2024 to May 2026 · Latin honors. STEM designated. Concentrations: Business Analytics &amp; Machine Learning; Entrepreneurship.</li>
+              <li><strong class="li-title">B.E. in Electronics and Communication Engineering, IOE Pulchowk Campus, Tribhuvan University</strong>November 2016 to March 2021 · Focus: Data Science, Artificial Intelligence, and Big Data.</li>
+            </ul>
+          </div>
+          <div class="side-block">
             <h3>Certifications</h3>
             <ul class="compact-list">
               <li><span>Professional Scrum Product Owner I (PSPO I), Scrum.org, October 2026. <a class="cert-link" href="https://www.credly.com/badges/c4fe2ae5-cb8d-4af0-a831-c1920c166896/" target="_blank" rel="noopener noreferrer">Verify</a></span></li>
-              <li>Machine Learning, Stanford</li>
-              <li>Big Data, UC San Diego</li>
+              <li>Leadership Across Difference, Babson College, May 2026</li>
+              <li>L'Oréal Brandstorm Certificate, L'Oréal, April 2025</li>
+              <li>Machine Learning, Stanford University, November 2018</li>
+              <li>Google Cloud Big Data and Machine Learning Fundamentals, Google Cloud, November 2018</li>
+              <li>Internet of Things: Multimedia Technologies, UC San Diego, November 2018</li>
+              <li>Introduction to Big Data, UC San Diego, October 2018</li>
             </ul>
           </div>
           <div class="side-block">
-            <h3>Recognition and leadership</h3>
+            <h3>Leadership and volunteering</h3>
             <ul class="compact-list">
-              <li>Top 20 Campus Director globally, Hult Prize Foundation, Class of 2021</li>
-              <li>L'Oréal Brandstorm 2025, Certificate of Recognition, Babson College team</li>
-              <li>Hack A Week Fintech Category Winner, CityTech 2019</li>
-              <li>Academic Mentor, Babson Summer Study Program, 2025</li>
+              <li><strong class="li-title">Board Fellow, Justice 4 Housing</strong>September 2025 to May 2026 · Through Babson Board Fellows.</li>
+              <li><strong class="li-title">Strategic Advisor, Green Lead</strong>August 2023 to June 2025 · Advised leadership on sustainability strategy and market analysis.</li>
+              <li><strong class="li-title">Kathmandu Regional Summit Coordinator, Hult Prize Nepal</strong>2021 · Coordinated 50+ volunteers for a summit with 60+ competing startup teams.</li>
+              <li><strong class="li-title">Lead Organizer, Quantum Hack</strong>2020 · 36 hour virtual hackathon with 3,000+ attendees, 1,000+ participants, 30+ international partners, and 15 sponsors.</li>
+              <li><strong class="li-title">Campus Director, Hult Prize at IOE Pulchowk</strong>2020 · Led the campus entrepreneurship program across 13+ campuses, supporting 100+ startup teams.</li>
             </ul>
           </div>
           <div class="side-block">
-            <h3>What makes this profile unusual</h3>
+            <h3>Languages</h3>
             <ul class="compact-list">
-              <li>B.E. in Electronics and Communication Engineering, applied to product and data work.</li>
-              <li>Worked across Nepal, South Asia, and the US, comfortable with ambiguity and cross cultural teams.</li>
-              <li>MBA concentrations in Business Analytics and Machine Learning.</li>
-              <li>Fluent in English, Nepali, and Hindi.</li>
+              <li>English, Nepali, and Hindi</li>
             </ul>
           </div>
         </aside>
@@ -600,9 +728,9 @@
         <div class="achievement-panel">
           <img src="images/top20_2.jpg" alt="Official Hult Prize graphic naming Jay Kishan Panjiyar as Top 20 Campus Director, Class of 2021" loading="lazy" />
           <div class="overlay">
-            <span class="pill amber">Global · Top 20</span>
+            <span class="pill amber">Global · Top 20 of 3,000+</span>
             <h3>Top 20 Campus Director globally</h3>
-            <p>Recognized among the Top 20 Campus Directors globally at the Hult Prize for leading large scale entrepreneurship programs and driving measurable impact across universities.</p>
+            <p>Hult Prize Foundation, May 2021. I organized one of the top 20 entrepreneurial events worldwide out of more than 3,000 global programs, hosted virtually during the COVID year.</p>
           </div>
         </div>
 
@@ -612,7 +740,7 @@
               <img src="images/Case.jpeg" alt="L'Oréal Brandstorm 2025 Certificate of Recognition for Jay Kishan Panjiyar" loading="lazy" />
             </div>
             <div class="body">
-              <span class="pill amber">Recognition</span>
+              <span class="pill amber">Recognition · 2025</span>
               <h4>L'Oréal Brandstorm 2025 Certificate of Recognition</h4>
               <p>Represented Babson in a global case competition and presented solutions to industry judges.</p>
             </div>
@@ -623,9 +751,9 @@
               <img src="images/ict_award.png" alt="Screenshot showing Top 5 Finalists for Rising Student ICT Award 2020 including Baala project" loading="lazy" />
             </div>
             <div class="body">
-              <span class="pill amber">Top 5</span>
+              <span class="pill amber">Top 5 of 65 · 2020</span>
               <h4>Top 5 Finalist, Rising Student ICT Award</h4>
-              <p>Top 5 finalist for building Baala, a solution focused on real world problem solving.</p>
+              <p>Baala, which converts keratin waste into amino acids sold at one tenth of the market price, was selected among the Top 5 of 65 student startups across Nepal.</p>
             </div>
           </article>
 
@@ -634,7 +762,7 @@
               <img src="images/hack_a_week.jpg" alt="Team Khudra receiving winner's check at Citytech Hack-A-Week 2019" loading="lazy" />
             </div>
             <div class="body">
-              <span class="pill amber">Winner</span>
+              <span class="pill amber">Winner · 2019</span>
               <h4>Hack A Week, FinTech category winner</h4>
               <p>Won first place by building and pitching a fintech solution under time constraints, demonstrating product thinking and execution.</p>
             </div>
@@ -645,12 +773,58 @@
               <img src="images/mechtrix.jpg" alt="Jay holding a trophy and certificate of achievement at Mechtrix competition" loading="lazy" style="object-position: 50% 25%;" />
             </div>
             <div class="body">
-              <span class="pill amber">Winner</span>
-              <h4>Mechtrix winner</h4>
-              <p>Secured top position in a national level competition, reflecting strong problem solving and competitive performance.</p>
+              <span class="pill amber">Winner · 2019</span>
+              <h4>Winner, MechTrix Ideathon</h4>
+              <p>Won the national mechanical engineering exhibition with a supply chain concept connecting rural farm produce to urban markets, using a cloud dashboard and computer vision.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card">
+            <div class="thumb">
+              <img src="images/drr.jpg" alt="Group receiving award certificates at a youth hackathon event in Nepal" loading="lazy" />
+            </div>
+            <div class="body">
+              <span class="pill amber">Best Practicable Idea · 2019</span>
+              <h4>Youth Hacks for DRR</h4>
+              <p>Won the Nepal Disaster Risk Reduction Hackathon with an IoT network of earthquake detectors designed to give a 4 to 6 second early warning.</p>
+            </div>
+          </article>
+
+          <article class="achievement-card">
+            <div class="thumb">
+              <img src="images/myc.jpg" alt="Two people exchanging a trophy at a youth competition event in Nepal" loading="lazy" />
+            </div>
+            <div class="body">
+              <span class="pill amber">Best Idea Award · 2019</span>
+              <h4>MYC Startup Pitching</h4>
+              <p>A 3D printed navigation headset with ultrasonic sensors that turns obstacles into audio cues for visually impaired people.</p>
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="recommendations" class="block reveal">
+      <div class="section-top">
+        <div>
+          <span class="mono section-kicker">Recommendations</span>
+          <h2 class="section-title">What people I have worked with say.</h2>
+        </div>
+        <p class="section-desc">From recommendations on my LinkedIn profile.</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>Jay proactively initiated projects, communicated the results, and documented his work better than most other consultants.</blockquote>
+          <figcaption><strong>CEO, FireFlower Alternative Energy</strong>Managed Jay directly</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Jay is an effective communicator. He works extremely hard and can present complex ideas with ease.</blockquote>
+          <figcaption><strong>President and CEO, Central One Federal Credit Union</strong>Client</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Jay demonstrated solid critical thinking, leadership, analysis, and communication skills. His engagement with our executives was very confident and professional.</blockquote>
+          <figcaption><strong>Community Relations Ambassador, Central One Federal Credit Union</strong>Client</figcaption>
+        </figure>
       </div>
     </section>
 

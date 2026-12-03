@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jay Kishan Panjiyar | Product Management, AI Transformation &amp; Analytics</title>
   <meta name="description" content="Jay Kishan Panjiyar: product management, AI transformation, and analytics. Engineer and Babson STEM MBA working across fintech, payments, and financial data. Product Lead at Clinwis and SRAN. Professional Scrum Product Owner I (PSPO I) certified." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jaykishanpanjiyar.com.np/" />
+  <meta property="og:title" content="Jay Kishan Panjiyar | Product Lead" />
+  <meta property="og:description" content="Turning AI into products teams trust. Product Lead building Clinwis, an AI CFO for clinics, and SRAN, a research platform for Nepal's capital markets." />
+  <meta property="og:image" content="https://jaykishanpanjiyar.com.np/images/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -252,6 +260,91 @@
     .achievement-panel img { position: static; aspect-ratio: 1 / 1; height: auto; }
     .achievement-panel::after { display: none; }
     .achievement-panel .overlay { position: static; }
+
+    /* Story flow */
+    .progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--accent); z-index: 60; transition: width 0.1s linear; }
+    .building-now { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); display: grid; gap: 10px; }
+    .now-label { color: var(--dim); margin-bottom: 4px; }
+    .now-item { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font-size: 15px; color: var(--mute); transition: border-color 0.2s, transform 0.2s; }
+    .now-item b { color: var(--ink); font-weight: 700; margin-right: 6px; }
+    .now-item i { margin-left: auto; font-style: normal; color: var(--accent); font-weight: 600; }
+    .now-item:hover { border-color: var(--ink); transform: translateX(3px); }
+
+    .journey { list-style: none; position: relative; }
+    .journey::before { content: ""; position: absolute; left: 31px; top: 12px; bottom: 12px; width: 1px; background: var(--line2); }
+    .journey .chapter { display: grid; grid-template-columns: 64px 1fr 230px; gap: 36px; padding: 0 0 56px; border: 0; align-items: start; }
+    .journey .chapter:last-child { padding-bottom: 0; }
+    .ch-num { position: relative; z-index: 1; width: 64px; height: 64px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line2); display: grid; place-items: center; font-weight: 700; font-size: 18px; color: var(--accent); }
+    .chapter:last-child .ch-num { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .ch-meta { font-size: 13.5px; font-weight: 600; color: var(--dim); margin: 4px 0 10px; }
+    .ch-body h3 { font-size: 32px; line-height: 1.12; letter-spacing: -0.03em; font-weight: 700; margin-bottom: 14px; max-width: 640px; }
+    .ch-body p { color: var(--mute); font-size: 17px; line-height: 1.7; max-width: 640px; }
+    .inline-link { color: var(--accent); font-weight: 600; border-bottom: 1px solid currentColor; white-space: nowrap; }
+    .ch-proof { margin-top: 8px; padding: 20px; border-left: 3px solid var(--accent); background: var(--paper); border-radius: 0 6px 6px 0; }
+    .ch-proof strong { display: block; font-size: 40px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+    .ch-proof span { display: block; color: var(--mute); font-size: 13.5px; margin-top: 8px; }
+
+    .case { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); overflow: hidden; }
+    .case + .case { margin-top: 28px; }
+    .case-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding: 40px 40px 32px; border-bottom: 1px solid var(--line); }
+    .case-head h3 { font-size: 40px; line-height: 1.05; letter-spacing: -0.035em; font-weight: 700; margin: 12px 0 10px; max-width: 760px; }
+    .case-role { color: var(--mute); font-size: 15px; }
+    .case-links { display: flex; gap: 10px; flex-shrink: 0; flex-wrap: wrap; }
+    .case-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .case-step { padding: 30px 28px; border-right: 1px solid var(--line); }
+    .case-step:last-child { border-right: 0; }
+    .step-label { display: block; font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 14px; }
+    .case-step p, .case-step li { color: var(--mute); font-size: 15px; line-height: 1.6; }
+    .case-step b { color: var(--ink); font-weight: 600; }
+    .case-step ul { list-style: none; display: grid; gap: 12px; }
+    .case-step li { position: relative; padding-left: 16px; }
+    .case-step li::before { content: ""; position: absolute; left: 0; top: 10px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+    .case-results { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--ink); color: #fff; }
+    .case-results div { padding: 28px; border-right: 1px solid #2c2b25; }
+    .case-results div:last-child { border-right: 0; }
+    .case-results strong { display: block; font-size: 34px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; }
+    .case-results span { display: block; color: #B9B3A6; font-size: 13.5px; margin-top: 8px; }
+
+    .principles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .principle { padding: 28px 24px; border-top: 3px solid var(--ink); background: var(--paper); border-radius: 0 0 6px 6px; }
+    .p-num { display: block; font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 26px; }
+    .principle h3 { font-size: 22px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; margin-bottom: 12px; }
+    .principle p { color: var(--mute); font-size: 14.5px; }
+
+    .more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .more-grid .showcase-card > img { height: 200px; }
+    .stat-visual { height: 200px; background: var(--ink); color: #fff; display: flex; flex-direction: column; justify-content: flex-end; padding: 26px 28px; }
+    .stat-visual strong { font-size: 52px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+    .stat-visual span { color: #B9B3A6; font-size: 14px; margin-top: 8px; }
+
+    .roles { display: grid; gap: 0; }
+    .role { border-top: 1px solid var(--line); }
+    .role:last-child { border-bottom: 1px solid var(--line); }
+    .role summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto 28px; gap: 20px; align-items: center; padding: 22px 0; }
+    .role summary::-webkit-details-marker { display: none; }
+    .role-main h3 { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+    .role-meta { color: var(--dim); font-size: 13.5px; text-align: right; }
+    .role-meta .pill.now { color: #2E9E5B; margin-right: 6px; }
+    .role-toggle { width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line2); position: relative; transition: transform 0.2s, background 0.2s; }
+    .role-toggle::before, .role-toggle::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 1.5px; background: var(--ink); transform: translate(-50%, -50%); }
+    .role-toggle::after { transform: translate(-50%, -50%) rotate(90deg); transition: opacity 0.2s; }
+    .role[open] .role-toggle { background: var(--ink); }
+    .role[open] .role-toggle::before { background: #fff; }
+    .role[open] .role-toggle::after { opacity: 0; }
+    .role summary:hover h3 { color: var(--accent); }
+    .role-body { padding: 0 0 26px; }
+    .role-body .experience-desc { margin-top: 0; }
+    .role-body ul { margin-top: 14px; list-style: none; display: grid; gap: 10px; }
+    .role-body li { color: var(--mute); font-size: 15.5px; position: relative; padding-left: 22px; }
+    .role-body li::before { content: ""; position: absolute; left: 0; top: 12px; width: 10px; height: 1px; background: var(--ink); }
+    .case-shots { padding: 32px 40px 8px; background: #F2F2EE; border-bottom: 1px solid var(--line); display: grid; gap: 18px; }
+    .case-shots.two { grid-template-columns: 1fr 1.1fr; align-items: start; }
+    .shot { border-radius: 8px; overflow: hidden; background: #fff; border: 1px solid var(--line2); box-shadow: 0 18px 40px -22px rgba(21,20,15,0.35); }
+    .shot-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--line); background: #FAFAF8; }
+    .shot-bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--line2); }
+    .shot-bar span { margin-left: 10px; font-size: 12px; color: var(--dim); }
+    .shot img { width: 100%; height: auto; }
+    .shot-caption { grid-column: 1 / -1; color: var(--dim); font-size: 13px; padding-bottom: 18px; }
     @media (max-width: 1080px) {
       .nav { display: none; }
       h1 { font-size: 62px; }
@@ -263,6 +356,16 @@
       .story-grid, .showcase-grid, .experience-layout, .achievement-wrap, .contact-wrap { grid-template-columns: 1fr; gap: 32px; }
       .story-photo { max-width: 420px; }
       .text-card { grid-row: auto; }
+      .journey .chapter { grid-template-columns: 64px 1fr; }
+      .ch-proof { grid-column: 2; margin-top: 0; }
+      .case-head { flex-direction: column; align-items: flex-start; }
+      .case-grid { grid-template-columns: 1fr 1fr; }
+      .case-step:nth-child(2) { border-right: 0; }
+      .case-step:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .case-results { grid-template-columns: 1fr 1fr; }
+      .case-results div:nth-child(-n+2) { border-bottom: 1px solid #2c2b25; }
+      .principles { grid-template-columns: 1fr 1fr; }
+      .more-grid { grid-template-columns: 1fr; }
       .story, .quotes { grid-template-columns: 1fr; gap: 28px; }
       .story-aside { position: static; max-width: 420px; }
       .experience-side { position: static; }
@@ -290,8 +393,24 @@
       .sran-stats { padding: 24px 24px 0; }
       .pipe { padding: 20px 24px 30px; }
       .experience-entry { grid-template-columns: 1fr; gap: 8px; }
-      .chapter { grid-template-columns: 1fr; gap: 8px; }
-      .chapter p { font-size: 16px; }
+      .journey::before { left: 21px; }
+      .journey .chapter { grid-template-columns: 44px 1fr; gap: 18px; padding-bottom: 40px; }
+      .ch-num { width: 44px; height: 44px; font-size: 14px; }
+      .ch-body h3 { font-size: 24px; }
+      .ch-body p { font-size: 16px; }
+      .ch-proof strong { font-size: 32px; }
+      .case-head { padding: 26px 22px 22px; }
+      .case-head h3 { font-size: 28px; }
+      .case-grid { grid-template-columns: 1fr; }
+      .case-shots { padding: 20px 16px 4px; }
+      .case-shots.two { grid-template-columns: 1fr; }
+      .case-step { border-right: 0; border-bottom: 1px solid var(--line); padding: 22px; }
+      .case-results div { padding: 20px 18px; }
+      .case-results strong { font-size: 24px; }
+      .principles { grid-template-columns: 1fr; }
+      .role summary { grid-template-columns: 1fr 28px; }
+      .role-meta { grid-column: 1; grid-row: 2; text-align: left; }
+      .role-toggle { grid-column: 2; grid-row: 1; }
       .experience-head h3 { font-size: 23px; }
       .achievement-cards { grid-template-columns: 1fr; }
       .achievement-panel { min-height: 460px; }
@@ -312,6 +431,7 @@
   </style>
 </head>
 <body>
+  <div class="progress" id="progress"></div>
   <header class="topbar">
     <div class="wrap">
       <a class="brand" href="#">
@@ -324,11 +444,11 @@
         </div>
       </a>
       <nav class="nav">
-        <a href="#about">Story</a>
-        <a href="#work">Work</a>
+        <a href="#journey">Story</a>
+        <a href="#cases">Case studies</a>
+        <a href="#principles">How I work</a>
         <a href="#experience">Experience</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#gallery">Gallery</a>
+        <a href="#achievements">Recognition</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="status"><span class="dot"></span>Open to work</div>
@@ -347,24 +467,19 @@
           <span class="credential-verify">Verify ↗</span>
         </a>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Let’s Connect</a>
-          <a class="btn" href="#work">See My Work →</a>
+          <a class="btn btn-primary" href="#journey">Read my story ↓</a>
+          <a class="btn" href="#contact">Let’s Connect</a>
         </div>
-        <div class="hero-bottom">
-          <div class="mini-card">
-            <small class="mono">Target Roles</small>
-            <strong>Product Management and AI Transformation.</strong>
-          </div>
-          <div class="mini-card">
-            <small class="mono">Edge</small>
-            <strong>Engineer by training, operator by experience, product manager by choice.</strong>
-          </div>
+        <div class="building-now">
+          <span class="mono now-label">Building now</span>
+          <a class="now-item" href="https://www.clinverahealth.com/" target="_blank" rel="noopener noreferrer"><span class="dot"></span><span><b>Clinwis</b> AI CFO for clinics · live pilot</span><i>↗</i></a>
+          <a class="now-item" href="https://sran.com.np/" target="_blank" rel="noopener noreferrer"><span class="dot"></span><span><b>SRAN</b> Nepal market research platform · live</span><i>↗</i></a>
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="photo">
-          <img src="images/profile-pic.jpg" alt="Jay Kishan Panjiyar professional headshot of Jay Kishan Panjiyar in a suit and tie" loading="eager" />
+          <img src="images/profile-pic.webp" alt="Jay Kishan Panjiyar professional headshot of Jay Kishan Panjiyar in a suit and tie" loading="eager" />
         </div>
         <div class="hero-badge">
           <div class="mono"><span class="dot"></span>Currently</div>
@@ -392,142 +507,279 @@
       </div>
     </section>
 
-    <section id="about" class="block reveal">
+    <!-- JOURNEY -->
+    <section id="journey" class="block reveal">
       <div class="section-top">
         <div>
-          <span class="mono section-kicker">My Story</span>
+          <span class="mono section-kicker">My story</span>
           <h2 class="section-title">Engineer by training, operator by experience, product manager by choice.</h2>
         </div>
+        <p class="section-desc">Six chapters, each one teaching me something I now use every day as a product manager.</p>
       </div>
-      <div class="story">
-        <div class="chapters">
-          <div class="chapter">
-            <div class="when">The building side<small>IOE Pulchowk · 2016 to 2021</small></div>
-            <p>I started on the building side. I trained as an <strong>electronics and communication engineer</strong> with a focus on data science and AI, and I still write code.</p>
+
+      <ol class="journey">
+        <li class="chapter">
+          <div class="ch-num">01</div>
+          <div class="ch-body">
+            <div class="ch-meta">IOE Pulchowk · 2016 to 2021</div>
+            <h3>I started on the building side.</h3>
+            <p>I trained as an electronics and communication engineer with a focus on data science and AI, and I still write code.</p>
           </div>
-          <div class="chapter">
-            <div class="when">What code can't do<small>Hult Prize · 2021 to 2022</small></div>
-            <p>Hult Prize showed me what code alone can't do. As Regional Associate for Central and South Asia, I mentored <strong>more than 100 Campus Directors</strong> and ran operations for <strong>four Regional Impact Summits</strong> in Mumbai, Dhaka, Islamabad and Kathmandu. I watched student teams across the region try to turn ideas into ventures. The ones that survived kept talking to the people they were building for.</p>
+          <div class="ch-proof"><strong>B.E.</strong><span>Electronics and Communication Engineering</span></div>
+        </li>
+        <li class="chapter">
+          <div class="ch-num">02</div>
+          <div class="ch-body">
+            <div class="ch-meta">Hult Prize Foundation · 2021 to 2022</div>
+            <h3>Code alone can't make a venture survive.</h3>
+            <p>As Regional Associate for Central and South Asia, I mentored more than 100 Campus Directors and ran operations for four Regional Impact Summits in Mumbai, Dhaka, Islamabad and Kathmandu. The teams that survived kept talking to the people they were building for.</p>
           </div>
-          <div class="chapter">
-            <div class="when">The commercial side<small>IME Khalti · 2023 to 2024</small></div>
-            <p>So I crossed to the commercial side. At IME Khalti, Nepal's leading digital wallet, I helped launch <strong>Khalti Places</strong> as part of more than 10 new services and partnerships. I also managed 16 business development officers on a team that closed <strong>more than 1,500 partnerships</strong>, including 150+ Tier 1 businesses. Merchants don't care how elegant your technology is. They care whether it brings in customers.</p>
+          <div class="ch-proof"><strong>100+</strong><span>Campus Directors mentored across Central and South Asia</span></div>
+        </li>
+        <li class="chapter">
+          <div class="ch-num">03</div>
+          <div class="ch-body">
+            <div class="ch-meta">IME Khalti · 2023 to 2024</div>
+            <h3>Customers don't buy elegant technology.</h3>
+            <p>At Nepal's leading digital wallet, I helped launch Khalti Places as part of more than 10 new services and partnerships, and translated merchant needs into integration requirements across wallets, gateways, QR and POS. Merchants care whether it brings in customers.</p>
           </div>
-          <div class="chapter">
-            <div class="when">Connecting the two<small>Babson and FireFlower · 2024 to 2026</small></div>
-            <p>Babson is where I connected the two, through a <strong>STEM MBA</strong> with two concentrations: Business Analytics &amp; Machine Learning, and Entrepreneurship. At FireFlower Alternative Energy, I tested that as a product and technology consultant. I built internal tools and prototypes, put them in front of leadership, and let their reactions shape the next version.</p>
+          <div class="ch-proof"><strong>10+</strong><span>new services and initiatives launched, including Khalti Places</span></div>
+        </li>
+        <li class="chapter">
+          <div class="ch-num">04</div>
+          <div class="ch-body">
+            <div class="ch-meta">Babson MBA, FireFlower, Central One · 2024 to 2026</div>
+            <h3>Put it in front of people. Let their reactions shape it.</h3>
+            <p>Babson is where I connected the two sides, through a STEM MBA in Business Analytics &amp; Machine Learning and Entrepreneurship. At FireFlower Alternative Energy I built prototypes, showed them to leadership, and let their reactions shape the next version.</p>
           </div>
-          <div class="chapter">
-            <div class="when">Answers investors can trust<small>SRAN · 2025 to now</small></div>
-            <p>At SRAN, I lead data and AI for a research platform covering <strong>280 listed companies</strong> in Nepal's capital markets. The hard problem there isn't getting AI to answer. It's getting an answer an investor can trust, which is why we validated bank data to <strong>100% integrity</strong> before shipping it.</p>
+          <div class="ch-proof"><strong>20%</strong><span>less manual administration at FireFlower through Salesforce automation</span></div>
+        </li>
+        <li class="chapter">
+          <div class="ch-num">05</div>
+          <div class="ch-body">
+            <div class="ch-meta">SRAN · 2025 to now</div>
+            <h3>The hard part isn't getting AI to answer. It's getting an answer people can trust.</h3>
+            <p>At SRAN I lead data and AI for a research platform covering 280 listed companies in Nepal's capital markets. We validated bank data to 100% integrity before shipping it. <a class="inline-link" href="#case-sran">Read the case study ↓</a></p>
           </div>
-          <div class="chapter">
-            <div class="when">Zero to one<small>Clinwis · 2026 to now</small></div>
-            <p>Today I am building Clinwis from zero to one. It is a live <strong>AI CFO for dental and specialty clinic owners</strong>, with <strong>3 clinics</strong> using it in a free pilot. It is everything I have learned in one product: engineering discipline, real users, and numbers that trace back to their source.</p>
+          <div class="ch-proof"><strong>100%</strong><span>data integrity on 9 major commercial banks</span></div>
+        </li>
+        <li class="chapter">
+          <div class="ch-num">06</div>
+          <div class="ch-body">
+            <div class="ch-meta">Clinwis · 2026 to now</div>
+            <h3>Everything I've learned, in one product.</h3>
+            <p>Today I am building Clinwis from zero to one: a live AI CFO for dental and specialty clinic owners. Engineering discipline, real users, and numbers that trace back to their source. <a class="inline-link" href="#case-clinwis">Read the case study ↓</a></p>
+          </div>
+          <div class="ch-proof"><strong>3</strong><span>clinics using it in a free pilot</span></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section id="cases" class="block reveal">
+      <div class="section-top">
+        <div>
+          <span class="mono section-kicker">Case studies</span>
+          <h2 class="section-title">Two products, from first conversation to live users.</h2>
+        </div>
+        <p class="section-desc">What the problem was, what I heard, what I decided, and what happened. Every link opens the real thing.</p>
+      </div>
+
+      <article class="case" id="case-clinwis">
+        <header class="case-head">
+          <div>
+            <span class="pill">Live pilot · AI product · 2026</span>
+            <h3>Clinwis: an AI CFO for dental and specialty clinic owners</h3>
+            <p class="case-role">Product Lead · working with a dentist cofounder and engineering</p>
+          </div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="https://www.clinverahealth.com/" target="_blank" rel="noopener noreferrer">Visit live site ↗</a>
+            <a class="btn" href="https://clinwis-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Try the demo ↗</a>
+          </div>
+        </header>
+        <div class="case-shots two">
+          <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>clinverahealth.com</span></div><img src="images/products/clinwis-dashboard.webp" alt="Clinwis practice overview showing revenue, net profit, cash increase and where the cash went" loading="lazy" width="498" height="439" /></figure>
+          <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>clinverahealth.com</span></div><img src="images/products/clinwis-bridge.webp" alt="Clinwis cash to profit bridge from accounting net profit to cash added to checking" loading="lazy" width="555" height="313" /></figure>
+          <p class="shot-caption">The live product: practice overview and the cash to profit bridge. Figures shown are sample clinic data.</p>
+        </div>
+        <div class="case-grid">
+          <div class="case-step">
+            <span class="step-label">The problem</span>
+            <p>Clinic owners manage money every week, yet can't see why profit and cash differ. Big calls like hiring, new equipment or a new location get made before anyone tests them against the numbers.</p>
+          </div>
+          <div class="case-step">
+            <span class="step-label">What I heard</span>
+            <p>I ran <b>20+ interviews</b> with clinic owners and dentists to decide what to build first. Clinics manage money every week but open a new location once every few years, so the weekly money job became the core.</p>
+          </div>
+          <div class="case-step">
+            <span class="step-label">What I decided</span>
+            <ul>
+              <li>AI CFO as the <b>P0 recurring core</b>; expansion tools as P1 and P2 add ons.</li>
+              <li><b>Python computes every number, Gemini only explains</b>, and a validator rejects any AI answer that doesn't match.</li>
+              <li>An evidence grade, source and timestamp on every number, so owners can trace any figure to its record.</li>
+            </ul>
+          </div>
+          <div class="case-step">
+            <span class="step-label">What I shipped</span>
+            <ul>
+              <li>The MVP with 5 core capabilities at launch.</li>
+              <li>Feature brief, prioritized backlog and UI screen map.</li>
+              <li>A 19 endpoint API and 5 schema database.</li>
+            </ul>
           </div>
         </div>
-        <div class="story-aside">
-          <div class="story-photo">
-            <img src="images/Case3.jpeg" alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" loading="lazy" />
-          </div>
-          <p class="story-caption">Presenting a healthcare budget strategy to Vertex Pharmaceuticals leadership.</p>
+        <div class="case-results">
+          <div><strong>3</strong><span>clinics live on a free pilot</span></div>
+          <div><strong>20+</strong><span>owner and dentist interviews</span></div>
+          <div><strong>$0.26 to $0.39</strong><span>AI cost per clinic per month</span></div>
+          <div><strong>$4.89 → $1.04</strong><span>platform cost per clinic, 10 to 500 clinics (modeled)</span></div>
         </div>
+      </article>
+
+      <article class="case" id="case-sran">
+        <header class="case-head">
+          <div>
+            <span class="pill">Live product · Fintech · 2025</span>
+            <h3>SRAN: a financial research platform for Nepal's capital markets</h3>
+            <p class="case-role">Product Lead, AI &amp; Data Products · leading a team of 5</p>
+          </div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">Visit sran.com.np ↗</a>
+          </div>
+        </header>
+        <div class="case-shots">
+          <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>sran.com.np</span></div><img src="images/products/sran-market.webp" alt="SRAN NEPSE Market Today page with index chart, sub indices, market snapshot and AI market read" loading="lazy" width="1600" height="672" /></figure>
+          <figure class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>sran.com.np</span></div><img src="images/products/sran-sectors.webp" alt="SRAN sector performance heatmap and ranked sub indices" loading="lazy" width="1600" height="305" /></figure>
+          <p class="shot-caption">The live terminal: NEPSE index, sub indices, market snapshot, the AI market read, and sector performance.</p>
+        </div>
+        <div class="case-grid">
+          <div class="case-step">
+            <span class="step-label">The problem</span>
+            <p>Comparable financials for Nepal's listed companies weren't in one place. Results live in PDFs across company websites, often mislabeled, scanned, or split between English and Nepali.</p>
+          </div>
+          <div class="case-step">
+            <span class="step-label">What I heard</span>
+            <p>I interviewed <b>5+ brokers and institutions</b> to decide what to build first, then kept translating feedback from pilot clients and internal users into requirements and priorities.</p>
+          </div>
+          <div class="case-step">
+            <span class="step-label">What I decided</span>
+            <ul>
+              <li>A <b>tiered extraction strategy</b> after evaluating 10+ PDF and AI tools: cheap parsing for simple files, Gemini for complex and scanned ones.</li>
+              <li><b>Trust before scale:</b> validate to 100% integrity on the major banks before shipping.</li>
+              <li>Freemium go to market, with wallet payments and no auto renew plans.</li>
+            </ul>
+          </div>
+          <div class="case-step">
+            <span class="step-label">What we shipped</span>
+            <ul>
+              <li>The 0 to 1 launch of the financial documents API (v1.0, Nov 2025).</li>
+              <li>An AI pipeline that narrowed 2,332 scraped PDF links to 640 relevant filings.</li>
+              <li>A live terminal: market data, charting, an AI session summary and as filed statements.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="case-results">
+          <div><strong>280</strong><span>companies across 12 sectors</span></div>
+          <div><strong>100%</strong><span>data integrity on 9 major banks</span></div>
+          <div><strong>1 → 7</strong><span>sectors covered by extraction</span></div>
+          <div><strong>2,332 → 640</strong><span>scraped links narrowed to relevant filings</span></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- PRINCIPLES -->
+    <section id="principles" class="block reveal">
+      <div class="section-top">
+        <div>
+          <span class="mono section-kicker">How I work</span>
+          <h2 class="section-title">Four habits behind every product I lead.</h2>
+        </div>
+      </div>
+      <div class="principles">
+        <div class="principle"><span class="p-num">1</span><h3>Talk to the people you build for.</h3><p>20+ clinic owner and dentist interviews before Clinwis; 5+ brokers before SRAN.</p></div>
+        <div class="principle"><span class="p-num">2</span><h3>Earn trust before you scale.</h3><p>SRAN shipped bank data only after it reached 100% integrity.</p></div>
+        <div class="principle"><span class="p-num">3</span><h3>Every number traces to its source.</h3><p>Clinwis puts an evidence grade, source and timestamp on every figure.</p></div>
+        <div class="principle"><span class="p-num">4</span><h3>Ship early, let reactions shape it.</h3><p>Prototypes in front of FireFlower leadership drove each next version.</p></div>
       </div>
     </section>
 
+    <!-- MORE WORK -->
     <section id="work" class="block reveal">
       <div class="section-top">
         <div>
-          <span class="mono section-kicker">Selected Work</span>
-          <h2 class="section-title">Selected work: product, data, and strategy.</h2>
+          <span class="mono section-kicker">More work</span>
+          <h2 class="section-title">Consulting in clean energy, finance, and healthcare.</h2>
         </div>
-        <p class="section-desc">Two live products I lead, plus consulting work in clean energy and healthcare. Every link opens the real thing.</p>
       </div>
-      <div class="showcase-grid">
-        <article class="showcase-card text-card">
+      <div class="more-grid">
+        <article class="showcase-card" data-title="Solar prospecting tool at FireFlower Alternative Energy" data-caption="Working session at the FireFlower Alternative Energy office" data-alt="Four people in a working meeting at FireFlower Alternative Energy office" data-image="images/FFAE.webp" data-category="work">
+          <img src="images/FFAE.webp" alt="Four people in a working meeting at FireFlower Alternative Energy office" loading="lazy" />
           <div class="showcase-content">
-            <div class="pill">Live pilot · AI product</div>
-            <h3>Clinwis, an AI CFO for dental and specialty clinic owners</h3>
-            <p>Connects accounting, bank and practice data, explains why profit and cash differ, and tests hiring, equipment and expansion decisions before the owner commits.</p>
-            <div class="live-links">
-              <a class="card-link" href="https://clinverahealth.com/" target="_blank" rel="noopener noreferrer">Visit clinverahealth.com ↗</a>
-              <a class="card-link" href="https://clinwis-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Try the demo ↗</a>
-            </div>
-          </div>
-          <div class="sran-stats">
-            <div><strong>3</strong><span>clinics live on a free pilot</span></div>
-            <div><strong>20+</strong><span>interviews with clinic owners and dentists</span></div>
-          </div>
-          <div class="pipe">
-            <span class="mono">How it earns trust</span>
-            <div class="node"><span class="ic">01</span>Python computes every number</div>
-            <div class="node"><span class="ic">02</span>Gemini only explains</div>
-            <div class="node"><span class="ic">03</span>A validator rejects any AI answer that doesn't match</div>
-            <div class="node"><span class="ic">04</span>Evidence grade, source and timestamp on every number</div>
-            <div class="stack"><span class="tag">MVP with 5 core capabilities</span><span class="tag">$0.26 to $0.39 AI cost per clinic per month</span></div>
+            <div class="pill amber">FireFlower Alternative Energy · 2025</div>
+            <h3>A solar prospecting tool</h3>
+            <p>Python and OpenStreetMap prototype that finds commercial rooftops, estimates rooftop area, and turns them into prospect lists for solar outreach.</p>
           </div>
         </article>
-
-        <article class="showcase-card text-card">
+        <article class="showcase-card stat-card">
+          <div class="stat-visual"><strong>$500K+</strong><span>in philanthropic programs evaluated</span></div>
           <div class="showcase-content">
-            <div class="pill">Live product · Fintech</div>
-            <h3>SRAN, a financial research platform for Nepal</h3>
-            <p>Free market data, charting, an AI session summary, and as filed financial statements for 280 NEPSE listed companies across 12 sectors. Freemium, with 4 paid products planned.</p>
-            <div class="live-links">
-              <a class="card-link" href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">Visit sran.com.np ↗</a>
-            </div>
-          </div>
-          <div class="sran-stats">
-            <div><strong>280</strong><span>companies across 12 sectors</span></div>
-            <div><strong>100%</strong><span>data integrity on 9 major commercial banks</span></div>
-          </div>
-          <div class="pipe">
-            <span class="mono">What I led</span>
-            <div class="node"><span class="ic">01</span>A team of 5, from a RAG prototype to a live market terminal</div>
-            <div class="node"><span class="ic">02</span>2,332 scraped PDF links narrowed to 640 relevant filings</div>
-            <div class="node"><span class="ic">03</span>Extraction expanded from 1 to 7 sectors</div>
-            <div class="node"><span class="ic">04</span>Tiered extraction chosen after evaluating 10+ PDF and AI tools</div>
-            <div class="stack"><span class="tag">Gemini 2.5 Flash</span><span class="tag">Python</span><span class="tag">Google Cloud</span><span class="tag">Supabase</span></div>
+            <div class="pill blue">Central One FCU · 2025</div>
+            <h3>An Impact Score Model for $500K+ in programs</h3>
+            <p>Led the strategy and analytics workstream and found a potential 25% cost reduction within lower performing initiatives.</p>
           </div>
         </article>
-
-        <article class="showcase-card" data-title="Solar prospecting tool at FireFlower Alternative Energy" data-caption="Working session at the FireFlower Alternative Energy office" data-alt="Four people in a working meeting at FireFlower Alternative Energy office" data-image="images/FFAE.jpeg" data-category="work">
-          <img src="images/FFAE.jpeg" alt="Four people in a working meeting at FireFlower Alternative Energy office" loading="lazy" />
+        <article class="showcase-card" data-title="Presenting strategy at Vertex Pharmaceuticals" data-caption="Presenting a healthcare budget strategy to Vertex Pharmaceuticals executives" data-alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" data-image="images/Case3.webp" data-category="work">
+          <img src="images/Case3.webp" alt="Student presenting a healthcare budget strategy slide at Vertex Pharmaceuticals" loading="lazy" style="object-position: 50% 40%;" />
           <div class="showcase-content">
-            <div class="pill amber">Data</div>
-            <h3>Built a solar prospecting tool</h3>
-            <p>Python and OpenStreetMap tool that finds commercial rooftops and turns them into prospect lists for solar outreach.</p>
-          </div>
-        </article>
-
-        <article class="showcase-card" data-title="Presenting strategy at Vertex Pharmaceuticals" data-caption="Presenting a healthcare budget strategy to Vertex Pharmaceuticals executives" data-alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" data-image="images/Case4.jpeg" data-category="work">
-          <img src="images/Case4.jpeg" alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" loading="lazy" style="object-position: 50% 35%;" />
-          <div class="showcase-content">
-            <div class="pill blue">Strategy</div>
-            <h3>Presented strategy to Vertex Pharmaceuticals</h3>
-            <p>Translated data into a clear healthcare budget recommendation for Vertex leadership.</p>
+            <div class="pill blue">Vertex Pharmaceuticals</div>
+            <h3>A healthcare budget recommendation</h3>
+            <p>Translated data into a clear healthcare budget recommendation and presented it to Vertex leadership.</p>
           </div>
         </article>
       </div>
     </section>
 
+    <!-- RECOMMENDATIONS -->
+    <section id="recommendations" class="block reveal">
+      <div class="section-top">
+        <div>
+          <span class="mono section-kicker">In their words</span>
+          <h2 class="section-title">What people I have worked with say.</h2>
+        </div>
+        <p class="section-desc">From recommendations on my LinkedIn profile.</p>
+      </div>
+      <div class="quotes">
+        <figure class="quote">
+          <blockquote>Jay proactively initiated projects, communicated the results, and documented his work better than most other consultants.</blockquote>
+          <figcaption><strong>CEO, FireFlower Alternative Energy</strong>Managed Jay directly</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Jay is an effective communicator. He works extremely hard and can present complex ideas with ease.</blockquote>
+          <figcaption><strong>President and CEO, Central One Federal Credit Union</strong>Client</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>Jay demonstrated solid critical thinking, leadership, analysis, and communication skills. His engagement with our executives was very confident and professional.</blockquote>
+          <figcaption><strong>Community Relations Ambassador, Central One Federal Credit Union</strong>Client</figcaption>
+        </figure>
+      </div>
+    </section>
     <section id="experience" class="block reveal">
       <div class="section-top">
         <div>
           <span class="mono section-kicker">Experience</span>
           <h2 class="section-title">Where I have built, led, and delivered.</h2>
         </div>
+        <p class="section-desc">Every role in full. The two current roles are open; tap any other to expand it.</p>
       </div>
-
       <div class="experience-layout">
-        <div class="experience-list">
-          <article class="experience-entry">
-            <div class="experience-meta">October 2026 to Present<br />Full time<br />Boston, MA, USA<br /><span class="pill now">Current</span></div>
-            <div>
-              <div class="experience-head">
-                <h3>Product Lead</h3>
-                <div class="experience-org">Clinwis · <a href="https://clinverahealth.com/" target="_blank" rel="noopener noreferrer">clinverahealth.com ↗</a></div>
-              </div>
+        <div class="experience-list roles">
+          <details class="role" open>
+            <summary>
+              <div class="role-main"><h3>Product Lead</h3><div class="experience-org">Clinwis · <a href="https://www.clinverahealth.com/" target="_blank" rel="noopener noreferrer">clinverahealth.com ↗</a></div></div>
+              <div class="role-meta"><span class="pill now">Current</span> October 2026 to Present · Full time · Boston, MA, USA</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <p class="experience-desc">AI CFO for dental and specialty clinic owners, live with 3 pilot clinics. Connects accounting, bank and practice data, explains why profit and cash differ, and tests hiring, equipment and expansion decisions before the owner commits.</p>
               <ul>
                 <li>Ran 20+ interviews with clinic owners and dentists to decide what to build first.</li>
@@ -540,15 +792,14 @@
                 <li>Modeled unit economics: $0.26 to $0.39 AI cost per clinic per month; platform cost falls from $4.89 to $1.04 per clinic from 10 to 500 clinics.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">March 2025 to Present<br />Part time<br />Remote<br /><span class="pill now">Current</span></div>
-            <div>
-              <div class="experience-head">
-                <h3>Product Lead | AI &amp; Data Products</h3>
-                <div class="experience-org">SRAN · <a href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">sran.com.np ↗</a></div>
-              </div>
+          </details>
+          <details class="role" open>
+            <summary>
+              <div class="role-main"><h3>Product Lead | AI &amp; Data Products</h3><div class="experience-org">SRAN · <a href="https://sran.com.np/" target="_blank" rel="noopener noreferrer">sran.com.np ↗</a></div></div>
+              <div class="role-meta"><span class="pill now">Current</span> March 2025 to Present · Part time · Remote</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <p class="experience-desc">Financial research platform for Nepal capital markets, live at sran.com.np. Free market data, charting, an AI session summary, and as filed financial statements for 280 NEPSE listed companies across 12 sectors. Freemium, with 4 paid products planned.</p>
               <ul>
                 <li>Built the product and led a team of 5 from a RAG prototype to a live market terminal.</li>
@@ -561,15 +812,14 @@
                 <li>Define go to market plans and adoption metrics, including wallet payments and no auto renew plans.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">September 2025 to May 2026<br />Part time<br />Greater Boston</div>
-            <div>
-              <div class="experience-head">
-                <h3>Business &amp; Data Analyst</h3>
-                <div class="experience-org">Babson College</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Business &amp; Data Analyst</h3><div class="experience-org">Babson College</div></div>
+              <div class="role-meta">September 2025 to May 2026 · Part time · Greater Boston</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <p class="experience-desc">Operational reporting, data quality, requirements gathering, and technology coordination for Accessibility Services.</p>
               <ul>
                 <li>Extracted, cleaned, reconciled, and modeled AIM accommodation and examination data in Excel, producing service demand and capacity reports for the Director.</li>
@@ -578,15 +828,14 @@
                 <li>Helped reorganize approximately 350 examinations affected by a March snowstorm, coordinating schedule changes and operational adjustments.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">May 2025 to August 2025<br />Internship<br />Boston, MA, USA</div>
-            <div>
-              <div class="experience-head">
-                <h3>Product &amp; Technology Consultant</h3>
-                <div class="experience-org">FireFlower Alternative Energy</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Product &amp; Technology Consultant</h3><div class="experience-org">FireFlower Alternative Energy</div></div>
+              <div class="role-meta">May 2025 to August 2025 · Internship · Boston, MA, USA</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <p class="experience-desc">Clean energy advisory work combining AI and technology adoption, property data, and project economics.</p>
               <ul>
                 <li>Supported AI and technology adoption through rapid prototypes, leadership demonstrations, and iterative feedback.</li>
@@ -595,29 +844,27 @@
                 <li>Developed financial models and contributed research to evaluate clean energy project costs, returns, and viability.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">June 2025 to July 2025<br />Part time<br />Remote</div>
-            <div>
-              <div class="experience-head">
-                <h3>Academic Mentor, Summer Study Program</h3>
-                <div class="experience-org">Babson F.W. Olin Graduate School of Business</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Academic Mentor, Summer Study Program</h3><div class="experience-org">Babson F.W. Olin Graduate School of Business</div></div>
+              <div class="role-meta">June 2025 to July 2025 · Part time · Remote</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <ul>
                 <li>Mentored 40+ students from 30+ countries through customer discovery, prototyping, and social impact business development.</li>
                 <li>Delivered 100+ hours of instruction and coaching across 14 modules, guiding teams toward 10 Social Impact Project pitches.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">January 2025 to May 2025<br />Internship<br />Boston, MA, USA</div>
-            <div>
-              <div class="experience-head">
-                <h3>Strategy Consultant</h3>
-                <div class="experience-org">Central One Federal Credit Union · Babson Consulting Experience</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Strategy Consultant</h3><div class="experience-org">Central One Federal Credit Union · Babson Consulting Experience</div></div>
+              <div class="role-meta">January 2025 to May 2025 · Internship · Boston, MA, USA</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <p class="experience-desc">MBA consulting project completed through Babson Consulting Experience as part of a five person team.</p>
               <ul>
                 <li>Led the strategy and analytics workstream evaluating more than $500K in philanthropic programs.</li>
@@ -626,15 +873,14 @@
                 <li>Identified a potential 25% cost reduction opportunity within selected lower performing initiatives and recommended resource reallocation.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">April 2023 to August 2024<br />Full time<br />Kathmandu, Nepal</div>
-            <div>
-              <div class="experience-head">
-                <h3>Product, Partnerships &amp; Innovation Manager</h3>
-                <div class="experience-org">IME Khalti Ltd.</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Product, Partnerships &amp; Innovation Manager</h3><div class="experience-org">IME Khalti Ltd.</div></div>
+              <div class="role-meta">April 2023 to August 2024 · Full time · Kathmandu, Nepal</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <p class="experience-desc">Fintech company providing digital wallets, payment gateways, QR, POS, and enterprise payment solutions in Nepal.</p>
               <ul>
                 <li>Helped launch Khalti Places, a platform for merchant deals and offers and still an active IME Khalti product, as part of 10+ new services, partnerships, and business initiatives.</li>
@@ -644,35 +890,33 @@
                 <li>Coordinated digital finance and financial inclusion initiatives with organizations including UNDP, UNICEF, RERL, and the Red Cross.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">September 2022 to April 2023<br />Hybrid<br />Nepal</div>
-            <div>
-              <div class="experience-head">
-                <h3>Community Manager</h3>
-                <div class="experience-org">Nepal STEM Alliance</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Community Manager</h3><div class="experience-org">Nepal STEM Alliance</div></div>
+              <div class="role-meta">September 2022 to April 2023 · Hybrid · Nepal</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <ul>
                 <li>Built and managed a community of 1,000+ students participating in coding, robotics, and STEM programs.</li>
                 <li>Expanded outreach across 10+ cities in Nepal through school partnerships, workshops, educational events, and community engagement.</li>
               </ul>
             </div>
-          </article>
-
-          <article class="experience-entry">
-            <div class="experience-meta">June 2021 to August 2022<br />Full time<br />Kathmandu, Nepal</div>
-            <div>
-              <div class="experience-head">
-                <h3>Regional Associate for Central and South Asia</h3>
-                <div class="experience-org">Hult Prize Foundation</div>
-              </div>
+          </details>
+          <details class="role">
+            <summary>
+              <div class="role-main"><h3>Regional Associate for Central and South Asia</h3><div class="experience-org">Hult Prize Foundation</div></div>
+              <div class="role-meta">June 2021 to August 2022 · Full time · Kathmandu, Nepal</div>
+              <span class="role-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="role-body">
               <ul>
                 <li>Part of a regional team that recruited and onboarded 500+ Campus Directors across Asia; personally mentored and supervised 100+ Campus Directors across Central and South Asia.</li>
                 <li>Directed operational planning for four Regional Impact Summits in Mumbai, Dhaka, Islamabad, and Kathmandu, coordinating teams, schedules, judges, and startup participants.</li>
               </ul>
             </div>
-          </article>
+          </details>
         </div>
 
         <aside class="experience-side">
@@ -714,11 +958,10 @@
         </aside>
       </div>
     </section>
-
     <section id="achievements" class="block reveal">
       <div class="section-top">
         <div>
-          <span class="mono section-kicker">Achievements</span>
+          <span class="mono section-kicker">Recognition</span>
           <h2 class="section-title">Selected achievements and recognition.</h2>
         </div>
         <p class="section-desc">A few highlights that reflect leadership, execution, and competitive performance.</p>
@@ -726,7 +969,7 @@
 
       <div class="achievement-wrap">
         <div class="achievement-panel">
-          <img src="images/top20_2.jpg" alt="Official Hult Prize graphic naming Jay Kishan Panjiyar as Top 20 Campus Director, Class of 2021" loading="lazy" />
+          <img src="images/top20_2.webp" alt="Official Hult Prize graphic naming Jay Kishan Panjiyar as Top 20 Campus Director, Class of 2021" loading="lazy" />
           <div class="overlay">
             <span class="pill amber">Global · Top 20 of 3,000+</span>
             <h3>Top 20 Campus Director globally</h3>
@@ -737,7 +980,7 @@
         <div class="achievement-cards">
           <article class="achievement-card">
             <div class="thumb">
-              <img src="images/Case.jpeg" alt="L'Oréal Brandstorm 2025 Certificate of Recognition for Jay Kishan Panjiyar" loading="lazy" />
+              <img src="images/Case.webp" alt="L'Oréal Brandstorm 2025 Certificate of Recognition for Jay Kishan Panjiyar" loading="lazy" />
             </div>
             <div class="body">
               <span class="pill amber">Recognition · 2025</span>
@@ -748,7 +991,7 @@
 
           <article class="achievement-card">
             <div class="thumb">
-              <img src="images/ict_award.png" alt="Screenshot showing Top 5 Finalists for Rising Student ICT Award 2020 including Baala project" loading="lazy" />
+              <img src="images/ict_award.webp" alt="Screenshot showing Top 5 Finalists for Rising Student ICT Award 2020 including Baala project" loading="lazy" />
             </div>
             <div class="body">
               <span class="pill amber">Top 5 of 65 · 2020</span>
@@ -759,7 +1002,7 @@
 
           <article class="achievement-card">
             <div class="thumb">
-              <img src="images/hack_a_week.jpg" alt="Team Khudra receiving the winner's check at LOCUS Hack A Week 2019" loading="lazy" />
+              <img src="images/hack_a_week.webp" alt="Team Khudra receiving the winner's check at LOCUS Hack A Week 2019" loading="lazy" />
             </div>
             <div class="body">
               <span class="pill amber">Winner · 2019</span>
@@ -770,7 +1013,7 @@
 
           <article class="achievement-card">
             <div class="thumb">
-              <img src="images/mechtrix.jpg" alt="Jay holding a trophy and certificate of achievement at Mechtrix competition" loading="lazy" style="object-position: 50% 25%;" />
+              <img src="images/mechtrix.webp" alt="Jay holding a trophy and certificate of achievement at Mechtrix competition" loading="lazy" style="object-position: 50% 25%;" />
             </div>
             <div class="body">
               <span class="pill amber">Winner · 2019</span>
@@ -781,7 +1024,7 @@
 
           <article class="achievement-card">
             <div class="thumb">
-              <img src="images/drr.jpg" alt="Group receiving award certificates at a youth hackathon event in Nepal" loading="lazy" />
+              <img src="images/drr.webp" alt="Group receiving award certificates at a youth hackathon event in Nepal" loading="lazy" />
             </div>
             <div class="body">
               <span class="pill amber">Best Practicable Idea · 2019</span>
@@ -792,7 +1035,7 @@
 
           <article class="achievement-card">
             <div class="thumb">
-              <img src="images/myc.jpg" alt="Two people exchanging a trophy at a youth competition event in Nepal" loading="lazy" />
+              <img src="images/myc.webp" alt="Two people exchanging a trophy at a youth competition event in Nepal" loading="lazy" />
             </div>
             <div class="body">
               <span class="pill amber">Best Idea Award · 2019</span>
@@ -801,30 +1044,6 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section id="recommendations" class="block reveal">
-      <div class="section-top">
-        <div>
-          <span class="mono section-kicker">Recommendations</span>
-          <h2 class="section-title">What people I have worked with say.</h2>
-        </div>
-        <p class="section-desc">From recommendations on my LinkedIn profile.</p>
-      </div>
-      <div class="quotes">
-        <figure class="quote">
-          <blockquote>Jay proactively initiated projects, communicated the results, and documented his work better than most other consultants.</blockquote>
-          <figcaption><strong>CEO, FireFlower Alternative Energy</strong>Managed Jay directly</figcaption>
-        </figure>
-        <figure class="quote">
-          <blockquote>Jay is an effective communicator. He works extremely hard and can present complex ideas with ease.</blockquote>
-          <figcaption><strong>President and CEO, Central One Federal Credit Union</strong>Client</figcaption>
-        </figure>
-        <figure class="quote">
-          <blockquote>Jay demonstrated solid critical thinking, leadership, analysis, and communication skills. His engagement with our executives was very confident and professional.</blockquote>
-          <figcaption><strong>Community Relations Ambassador, Central One Federal Credit Union</strong>Client</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -847,166 +1066,166 @@
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
-          <article class="gallery-item" data-category="personal" data-title="Sharing pizza and good vibes with classmates at Babson" data-caption="Group of MBA students enjoying an outdoor lunch at Babson College" data-alt="Group of MBA students enjoying an outdoor lunch at Babson College" data-image="images/partiful-AdisPuneeth-jYGW273pNSlToG6kI25d.jpg">
-            <img src="images/partiful-AdisPuneeth-jYGW273pNSlToG6kI25d.jpg" alt="Group of MBA students enjoying an outdoor lunch at Babson College" loading="lazy" />
+          <article class="gallery-item" data-category="personal" data-title="Sharing pizza and good vibes with classmates at Babson" data-caption="Group of MBA students enjoying an outdoor lunch at Babson College" data-alt="Group of MBA students enjoying an outdoor lunch at Babson College" data-image="images/partiful-AdisPuneeth-jYGW273pNSlToG6kI25d.webp">
+            <img src="images/partiful-AdisPuneeth-jYGW273pNSlToG6kI25d.webp" alt="Group of MBA students enjoying an outdoor lunch at Babson College" loading="lazy" />
             <div class="gallery-caption">
               <h4>With classmates at Babson</h4>
               <p>Spent time building relationships and enjoying community with classmates at Babson.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="community" data-title="Networking and building connections at a Babson evening event" data-caption="Large diverse group photo at a Babson College networking event" data-alt="Large diverse group photo at a Babson College networking event" data-image="images/Babson6.jpg">
-            <img src="images/Babson6.jpg" alt="Large diverse group photo at a Babson College networking event" loading="lazy" />
+          <article class="gallery-item" data-category="community" data-title="Networking and building connections at a Babson evening event" data-caption="Large diverse group photo at a Babson College networking event" data-alt="Large diverse group photo at a Babson College networking event" data-image="images/Babson6.webp">
+            <img src="images/Babson6.webp" alt="Large diverse group photo at a Babson College networking event" loading="lazy" />
             <div class="gallery-caption">
               <h4>Babson networking event</h4>
               <p>Spent time building relationships and enjoying community with classmates at Babson.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="community" data-title="Standing tall with the Babson Beaver on campus" data-caption="Person posing in front of the giant Babson College inflatable beaver mascot" data-alt="Person posing in front of the giant Babson College inflatable beaver mascot" data-image="images/Babson11.jpg">
-            <img src="images/Babson11.jpg" alt="Person posing in front of the giant Babson College inflatable beaver mascot" loading="lazy" />
+          <article class="gallery-item" data-category="community" data-title="Standing tall with the Babson Beaver on campus" data-caption="Person posing in front of the giant Babson College inflatable beaver mascot" data-alt="Person posing in front of the giant Babson College inflatable beaver mascot" data-image="images/Babson11.webp">
+            <img src="images/Babson11.webp" alt="Person posing in front of the giant Babson College inflatable beaver mascot" loading="lazy" />
             <div class="gallery-caption">
               <h4>Standing tall with the Babson Beaver on campus</h4>
               <p> Babson college </p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="work" data-title="The world is yours at Kerry Murphy Healey Park" data-caption="Person in a suit standing in front of the iconic Babson globe sculpture" data-alt="Person in a suit standing in front of the iconic Babson globe sculpture" data-image="images/Babson13.jpg">
-            <img src="images/Babson13.jpg" alt="Person in a suit standing in front of the iconic Babson globe sculpture" loading="lazy" />
+          <article class="gallery-item" data-category="work" data-title="The world is yours at Kerry Murphy Healey Park" data-caption="Person in a suit standing in front of the iconic Babson globe sculpture" data-alt="Person in a suit standing in front of the iconic Babson globe sculpture" data-image="images/Babson13.webp">
+            <img src="images/Babson13.webp" alt="Person in a suit standing in front of the iconic Babson globe sculpture" loading="lazy" />
             <div class="gallery-caption">
               <h4>The world is yours at Kerry Murphy Healey Park</h4>
               <p>Babson college</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="work" data-title="Dressed up and ready to take on the world" data-caption="Five students in business attire posing at the Babson globe" data-alt="Five students in business attire posing at the Babson globe" data-image="images/Babson14.jpg">
-            <img src="images/Babson14.jpg" alt="Five students in business attire posing at the Babson globe" loading="lazy" />
+          <article class="gallery-item" data-category="work" data-title="Dressed up and ready to take on the world" data-caption="Five students in business attire posing at the Babson globe" data-alt="Five students in business attire posing at the Babson globe" data-image="images/Babson14.webp">
+            <img src="images/Babson14.webp" alt="Five students in business attire posing at the Babson globe" loading="lazy" />
             <div class="gallery-caption">
               <h4>Dressed up and ready to take on the world</h4>
               <p>Represented Babson in a professional setting, combining business school experience with real world exposure.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="community" data-title="Learning from the best" data-caption="Large class group photo with a guest speaker at Babson College" data-alt="Large class group photo with a guest speaker at Babson College" data-image="images/Babson15.jpg">
-            <img src="images/Babson15.jpg" alt="Large class group photo with a guest speaker at Babson College" loading="lazy" />
+          <article class="gallery-item" data-category="community" data-title="Learning from the best" data-caption="Large class group photo with a guest speaker at Babson College" data-alt="Large class group photo with a guest speaker at Babson College" data-image="images/Babson15.webp">
+            <img src="images/Babson15.webp" alt="Large class group photo with a guest speaker at Babson College" loading="lazy" />
             <div class="gallery-caption">
               <h4>Learning from the best</h4>
               <p>Classroom presence and exposure to practitioners.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="community" data-title="Celebrating Diwali in style on the steps of Babson" data-caption="Group in traditional South Asian attire outside a Babson building at night" data-alt="Group in traditional South Asian attire outside a Babson building at night" data-image="images/Babson8.jpg">
-            <img src="images/Babson8.jpg" alt="Group in traditional South Asian attire outside a Babson building at night" loading="lazy" />
+          <article class="gallery-item" data-category="community" data-title="Celebrating Diwali in style on the steps of Babson" data-caption="Group in traditional South Asian attire outside a Babson building at night" data-alt="Group in traditional South Asian attire outside a Babson building at night" data-image="images/Babson8.webp">
+            <img src="images/Babson8.webp" alt="Group in traditional South Asian attire outside a Babson building at night" loading="lazy" />
             <div class="gallery-caption">
               <h4>Celebrating Diwali in style on the steps of Babson</h4>
               <p>Culture, belonging, and community representation.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="community" data-title="After an inspiring session with industry leaders at Babson" data-caption="Group of students with guest speakers in a Babson classroom" data-alt="Group of students with guest speakers in a Babson classroom" data-image="images/Babson3.jpg">
-            <img src="images/Babson3.jpg" alt="Group of students with guest speakers in a Babson classroom" loading="lazy" />
+          <article class="gallery-item" data-category="community" data-title="After an inspiring session with industry leaders at Babson" data-caption="Group of students with guest speakers in a Babson classroom" data-alt="Group of students with guest speakers in a Babson classroom" data-image="images/Babson3.webp">
+            <img src="images/Babson3.webp" alt="Group of students with guest speakers in a Babson classroom" loading="lazy" />
             <div class="gallery-caption">
               <h4>After an inspiring session with industry leaders at Babson</h4>
               <p>Guest speaker session at Babson.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="community" data-title="Representing my culture with pride at Babson's International Day" data-caption="Person in traditional Nepali attire in front of Babson College backdrop" data-alt="Person in traditional Nepali attire in front of Babson College backdrop" data-image="images/Babson1.jpg">
-            <img src="images/Babson1.jpg" alt="Person in traditional Nepali attire in front of Babson College backdrop" loading="lazy" />
+          <article class="gallery-item" data-category="community" data-title="Representing my culture with pride at Babson's International Day" data-caption="Person in traditional Nepali attire in front of Babson College backdrop" data-alt="Person in traditional Nepali attire in front of Babson College backdrop" data-image="images/Babson1.webp">
+            <img src="images/Babson1.webp" alt="Person in traditional Nepali attire in front of Babson College backdrop" loading="lazy" />
             <div class="gallery-caption">
               <h4>Representing my culture with pride at Babson's International Day</h4>
               <p>Celebrated cultural identity while staying engaged in the Babson community.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="work" data-title="Vertex Pharmaceuticals, Boston" data-caption="Four students in business suits outside Vertex Pharmaceuticals headquarters" data-alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" data-image="images/Case4.jpeg">
-            <img src="images/Case4.jpeg" alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" loading="lazy" />
+          <article class="gallery-item" data-category="work" data-title="Vertex Pharmaceuticals, Boston" data-caption="Four students in business suits outside Vertex Pharmaceuticals headquarters" data-alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" data-image="images/Case4.webp">
+            <img src="images/Case4.webp" alt="Four students in business suits outside Vertex Pharmaceuticals headquarters" loading="lazy" />
             <div class="gallery-caption">
               <h4>Real world strategy meets real world industry</h4>
               <p>Vertex Pharmaceuticals</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="achievement" data-title="Representing Babson at the L'Oréal Brandstorm 2025 case competition" data-caption="Large group of MBA students in business attire at a case competition venue" data-alt="Large group of MBA students in business attire at a case competition venue" data-image="images/Case2.jpeg">
-            <img src="images/Case2.jpeg" alt="Large group of MBA students in business attire at a case competition venue" loading="lazy" />
+          <article class="gallery-item" data-category="achievement" data-title="Representing Babson at the L'Oréal Brandstorm 2025 case competition" data-caption="Large group of MBA students in business attire at a case competition venue" data-alt="Large group of MBA students in business attire at a case competition venue" data-image="images/Case2.webp">
+            <img src="images/Case2.webp" alt="Large group of MBA students in business attire at a case competition venue" loading="lazy" />
             <div class="gallery-caption">
               <h4>Fireflower Alternative Energy team</h4>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="personal" data-title="Summer in Boston with the Fireflower Alternative Energy team" data-caption="Four people smiling with the Boston skyline in the background" data-alt="Four people smiling with the Boston skyline in the background" data-image="images/FFAE3.jpeg">
-            <img src="images/FFAE3.jpeg" alt="Four people smiling with the Boston skyline in the background" loading="lazy" />
+          <article class="gallery-item" data-category="personal" data-title="Summer in Boston with the Fireflower Alternative Energy team" data-caption="Four people smiling with the Boston skyline in the background" data-alt="Four people smiling with the Boston skyline in the background" data-image="images/FFAE3.webp">
+            <img src="images/FFAE3.webp" alt="Four people smiling with the Boston skyline in the background" loading="lazy" />
             <div class="gallery-caption">
               <h4>Summer in Boston with the Fireflower Alternative Energy team</h4>
 
             </div>
           </article>
 
-          <article class="gallery-item" data-category="personal" data-title="Sailing on Boston Harbor with the Fireflower Alternative Energy team" data-caption="Three people on a sailboat with the Boston skyline behind them" data-alt="Three people on a sailboat with the Boston skyline behind them" data-image="images/FFAE2.jpeg">
-            <img src="images/FFAE2.jpeg" alt="Three people on a sailboat with the Boston skyline behind them" loading="lazy" />
+          <article class="gallery-item" data-category="personal" data-title="Sailing on Boston Harbor with the Fireflower Alternative Energy team" data-caption="Three people on a sailboat with the Boston skyline behind them" data-alt="Three people on a sailboat with the Boston skyline behind them" data-image="images/FFAE2.webp">
+            <img src="images/FFAE2.webp" alt="Three people on a sailboat with the Boston skyline behind them" loading="lazy" />
             <div class="gallery-caption">
               <h4>Sailing on Boston Harbor with the Fireflower Alternative Energy team</h4>
               <p>Boston, summer</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="leadership" data-title="Mentoring the next generation of entrepreneurs" data-caption="Screenshot of a Zoom session showing Jay as a mentor to summer students" data-alt="Screenshot of a Zoom session showing Jay as a mentor to summer students" data-image="images/Summermentor.jpeg">
-            <img src="images/Summermentor.jpeg" alt="Screenshot of a Zoom session showing Jay as a mentor to summer students" loading="lazy" />
+          <article class="gallery-item" data-category="leadership" data-title="Mentoring the next generation of entrepreneurs" data-caption="Screenshot of a Zoom session showing Jay as a mentor to summer students" data-alt="Screenshot of a Zoom session showing Jay as a mentor to summer students" data-image="images/Summermentor.webp">
+            <img src="images/Summermentor.webp" alt="Screenshot of a Zoom session showing Jay as a mentor to summer students" loading="lazy" />
             <div class="gallery-caption">
               <h4>Mentoring the next generation of entrepreneurs</h4>
               <p>Boston</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="achievement" data-title="Winning at the Youth Hackathon for DRR" data-caption="Group receiving award certificates at a youth hackathon event in Nepal" data-alt="Group receiving award certificates at a youth hackathon event in Nepal" data-image="images/drr.jpg">
-            <img src="images/drr.jpg" alt="Group receiving award certificates at a youth hackathon event in Nepal" loading="lazy" />
+          <article class="gallery-item" data-category="achievement" data-title="Winning at the Youth Hackathon for DRR" data-caption="Group receiving award certificates at a youth hackathon event in Nepal" data-alt="Group receiving award certificates at a youth hackathon event in Nepal" data-image="images/drr.webp">
+            <img src="images/drr.webp" alt="Group receiving award certificates at a youth hackathon event in Nepal" loading="lazy" />
             <div class="gallery-caption">
               <h4>Winning at the Youth Hackathon for DRR</h4>
               <p>An early innovation proof point.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="achievement" data-title="Celebrating winners at the Youth Hackathon for DRR" data-caption="Group photo with hackathon winners and organizers at an Inspire Nepal event" data-alt="Group photo with hackathon winners and organizers at an Inspire Nepal event" data-image="images/drr2.jpg">
-            <img src="images/drr2.jpg" alt="Group photo with hackathon winners and organizers at an Inspire Nepal event" loading="lazy" />
+          <article class="gallery-item" data-category="achievement" data-title="Celebrating winners at the Youth Hackathon for DRR" data-caption="Group photo with hackathon winners and organizers at an Inspire Nepal event" data-alt="Group photo with hackathon winners and organizers at an Inspire Nepal event" data-image="images/drr2.webp">
+            <img src="images/drr2.webp" alt="Group photo with hackathon winners and organizers at an Inspire Nepal event" loading="lazy" />
             <div class="gallery-caption">
               <h4>Celebrating winners at the Youth Hackathon for DRR</h4>
     
             </div>
           </article>
 
-          <article class="gallery-item" data-category="leadership" data-title="Representing at the Hult Prize OnCampus Program" data-caption="Group of students at the Hult Prize OnCampus Program at Institute of Engineering, Nepal" data-alt="Group of students at the Hult Prize OnCampus Program at Institute of Engineering, Nepal" data-image="images/hult_at_ioe.jpg">
-            <img src="images/hult_at_ioe.jpg" alt="Group of students at the Hult Prize OnCampus Program at Institute of Engineering, Nepal" loading="lazy" />
+          <article class="gallery-item" data-category="leadership" data-title="Representing at the Hult Prize OnCampus Program" data-caption="Group of students at the Hult Prize OnCampus Program at Institute of Engineering, Nepal" data-alt="Group of students at the Hult Prize OnCampus Program at Institute of Engineering, Nepal" data-image="images/hult_at_ioe.webp">
+            <img src="images/hult_at_ioe.webp" alt="Group of students at the Hult Prize OnCampus Program at Institute of Engineering, Nepal" loading="lazy" />
             <div class="gallery-caption">
               <h4>Representing at the Hult Prize OnCampus Program</h4>
               <p>Leadership journey before global recognition.</p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="leadership" data-title="Hult Prize OnCampus winners" data-caption="All winners at the Hult Prize OnCampus competition with trophies and certificates" data-alt="All winners at the Hult Prize OnCampus competition with trophies and certificates" data-image="images/hult_at_ioe2.jpg">
-            <img src="images/hult_at_ioe2.jpg" alt="All winners at the Hult Prize OnCampus competition with trophies and certificates" loading="lazy" />
+          <article class="gallery-item" data-category="leadership" data-title="Hult Prize OnCampus winners" data-caption="All winners at the Hult Prize OnCampus competition with trophies and certificates" data-alt="All winners at the Hult Prize OnCampus competition with trophies and certificates" data-image="images/hult_at_ioe2.webp">
+            <img src="images/hult_at_ioe2.webp" alt="All winners at the Hult Prize OnCampus competition with trophies and certificates" loading="lazy" />
             <div class="gallery-caption">
               <h4>Hult Prize OnCampus winners</h4>
               <p> Organized and led Hult Prize OnCampus program </p>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="achievement" data-title="Pitching Baala: From Waste to Wealth" data-caption="Presentation slide showing problem statement for Baala project at ICT Award 2020" data-alt="Presentation slide showing problem statement for Baala project at ICT Award 2020" data-image="images/ict_award2.png">
-            <img src="images/ict_award2.png" alt="Presentation slide showing problem statement for Baala project at ICT Award 2020" loading="lazy" />
+          <article class="gallery-item" data-category="achievement" data-title="Pitching Baala: From Waste to Wealth" data-caption="Presentation slide showing problem statement for Baala project at ICT Award 2020" data-alt="Presentation slide showing problem statement for Baala project at ICT Award 2020" data-image="images/ict_award2.webp">
+            <img src="images/ict_award2.webp" alt="Presentation slide showing problem statement for Baala project at ICT Award 2020" loading="lazy" />
             <div class="gallery-caption">
               <h4>Pitching Baala: From Waste to Wealth</h4>
             
             </div>
           </article>
 
-          <article class="gallery-item" data-category="achievement" data-title="Trophy handover moment at a youth competition in Nepal" data-caption="Two people exchanging a trophy at a youth competition event in Nepal" data-alt="Two people exchanging a trophy at a youth competition event in Nepal" data-image="images/myc.jpg">
-            <img src="images/myc.jpg" alt="Two people exchanging a trophy at a youth competition event in Nepal" loading="lazy" />
+          <article class="gallery-item" data-category="achievement" data-title="Trophy handover moment at a youth competition in Nepal" data-caption="Two people exchanging a trophy at a youth competition event in Nepal" data-alt="Two people exchanging a trophy at a youth competition event in Nepal" data-image="images/myc.webp">
+            <img src="images/myc.webp" alt="Two people exchanging a trophy at a youth competition event in Nepal" loading="lazy" />
             <div class="gallery-caption">
               <h4>Trophy handover moment at a youth competition in Nepal</h4>
             </div>
           </article>
 
-          <article class="gallery-item" data-category="achievement" data-title="Named one of the Hult Prize Top 20 Campus Directors globally" data-caption="Screenshot of Hult Prize OnCampus Awards announcing Jay as a Top 20 Campus Director" data-alt="Screenshot of Hult Prize OnCampus Awards announcing Jay as a Top 20 Campus Director" data-image="images/top20.jpg">
-            <img src="images/top20.jpg" alt="Screenshot of Hult Prize OnCampus Awards announcing Jay as a Top 20 Campus Director" loading="lazy" />
+          <article class="gallery-item" data-category="achievement" data-title="Named one of the Hult Prize Top 20 Campus Directors globally" data-caption="Screenshot of Hult Prize OnCampus Awards announcing Jay as a Top 20 Campus Director" data-alt="Screenshot of Hult Prize OnCampus Awards announcing Jay as a Top 20 Campus Director" data-image="images/top20.webp">
+            <img src="images/top20.webp" alt="Screenshot of Hult Prize OnCampus Awards announcing Jay as a Top 20 Campus Director" loading="lazy" />
             <div class="gallery-caption">
               <h4>Named one of the Hult Prize Top 20 Campus Directors globally</h4>
             </div>
@@ -1140,6 +1359,14 @@
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
       });
+
+      var bar = document.getElementById('progress');
+      function onScroll() {
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
 
       var reveals = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
